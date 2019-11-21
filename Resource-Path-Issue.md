@@ -2,10 +2,12 @@ One of the most contentious issues we face in API development is consensus on st
 
 There appears to be consensus on /collections/{collectionId}.  At least for those resources which are typically distributed as collections.  The final part of the path tells you something about the collection.  A taxonomy of these path fragments could look something like this:
 
-Path Fragment -> Resource
 /coverage -> Measurements organized in a regular or irregular grid
+
 /map -> 2D Rendered information displayable for human visual consumption
+
 /tile -> A subset of a dataset based on area of interest and level of detail
+
 /items -> <any>
 
 Wait a minute -- <any>!!
