@@ -8,9 +8,9 @@ There appears to be consensus on /collections/{collectionId}.  At least for thos
 
 /tile -> A subset of a dataset based on area of interest and level of detail
 
-/items -> <any>
+/items -> "<any>"
 
-Wait a minute -- <any>!!
+Wait a minute -- "<any>"!!
 
 What use is a path fragment which can be anything?
 
