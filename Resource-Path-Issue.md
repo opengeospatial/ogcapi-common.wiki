@@ -18,7 +18,7 @@ Actually, it’s the most useful of all.
 
 OGC Web Services are built around a taxonomy of data types; maps, features, coverages, etc.  It’s a data provider centric view of the world.  But what if we took a user-centric view of APIs.  What if collections are built around the information that a user needs to do their job?  
 
-Consider a first responder.  They a going to need a building model, routes of ingress and egress, photographs, overhead imagery, utilities, an elevation model, and all sorts of other supporting data. Everything they need to respond to an incident at a specific location.  And they are going to want it in one neat little package, a collection. 
+Consider a first responder.  They are going to need a building model, routes of ingress and egress, photographs, overhead imagery, utilities, an elevation model, and all sorts of other supporting data. Everything they need to respond to an incident at a specific location.  And they are going to want it in one neat little package, a collection. 
 So how is our first responder going to use “/collections/110_Maple_Avenue/”?  /maps, /coverage, /routes all have value.  But how do you access the collection contents as a whole?  /items.
 
 /items allows us to locate and access any content in the collection regardless of type.  So the fundamental access path for any collection is /collections/{collectionId}/items.  This does not mean that the other paths don’t have value, just at a different level.
