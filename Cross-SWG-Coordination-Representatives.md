@@ -4,15 +4,15 @@ You do not need to be a chair to be listed. If you are interested in being liste
 
 |  Name | SWG  |
 |---|---|
-| Chair  | OGC API - Features SWG  |
-| Chair  | OGC API - Maps SWG  |
-| Chair  | OGC API - Tiles SWG  |
-| Chair  | OGC API - Coverages SWG  |
-| Chair  | OGC API - Processes SWG  |
-| Chair  | OGC API - Styles SWG  |
-| Chair  | EDR API SWG  |
+| Clemens Portele  | OGC API - Features SWG  |
+| Joan Maso  | OGC API - Maps SWG  |
 | Jerome Jacovella St Louis  | OGC API - Maps SWG  |
+| Joan Maso  | OGC API - Tiles SWG  |
 | Jerome Jacovella St Louis | OGC API - Tiles SWG  |
+| Stephan Meissl  | OGC API - Coverages SWG  |
 | Jerome Jacovella St Louis  | OGC API - Coverages SWG  |
+| Benjamin Pross (TBC)  | OGC API - Processes SWG  |
 | Jerome Jacovella St Louis  | OGC API - Processes SWG  |
+| Jeff Harrison  | OGC API - Styles SWG  |
+| Chris Little (TBC)  | EDR API SWG  |
 | TBA | TBA  |
