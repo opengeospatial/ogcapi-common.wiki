@@ -11,4 +11,8 @@ You do not need to be a chair to be listed. If you are interested in being liste
 | Chair  | OGC API - Processes SWG  |
 | Chair  | OGC API - Styles SWG  |
 | Chair  | EDR API SWG  |
+| Jerome Jacovella St Louis  | OGC API - Maps SWG  |
+| Jerome Jacovella St Louis | OGC API - Tiles SWG  |
+| Jerome Jacovella St Louis  | OGC API - Coverages SWG  |
+| Jerome Jacovella St Louis  | OGC API - Processes SWG  |
 | TBA | TBA  |
