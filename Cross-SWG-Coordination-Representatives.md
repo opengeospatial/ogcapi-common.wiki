@@ -9,7 +9,7 @@ You do not need to be a chair to be listed. If you are interested in being liste
 | Jerome Jacovella St Louis  | OGC API - Maps SWG  |
 | Joan Maso  | OGC API - Tiles SWG  |
 | Jerome Jacovella St Louis | OGC API - Tiles SWG  |
-| Stephan Meissl  | OGC API - Coverages SWG  |
+| Stephan Meissl (TBC)  | OGC API - Coverages SWG  |
 | Jerome Jacovella St Louis  | OGC API - Coverages SWG  |
 | Benjamin Pross (TBC)  | OGC API - Processes SWG  |
 | Jerome Jacovella St Louis  | OGC API - Processes SWG  |
