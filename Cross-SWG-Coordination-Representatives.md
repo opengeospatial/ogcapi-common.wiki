@@ -1,6 +1,6 @@
 The following table shows Voting Members of other OGC API SWGs, that participate in the OGC API - Common SWG as representatives of those other OGC API SWGs. Note that the individuals listed below are also Voting Members of the OGC API - Common SWG. 
 
-You do not need to be a chair to be listed, however you do need to be a regular attendee of the relevant SWG. If you are interested in being listed, please let Gobe Hobona (@ghobona) know. The roles are subject to approval of the relevant SWG.
+You do not need to be a chair to be listed, however you do need to be a regular attendee of the relevant SWG. If you are interested in being listed, please let Gobe Hobona (@ghobona) know. The roles are subject to approval by the relevant SWG.
 
 |  Name | SWG  |
 |---|---|
