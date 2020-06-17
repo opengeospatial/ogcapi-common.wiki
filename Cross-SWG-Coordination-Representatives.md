@@ -14,6 +14,7 @@ You do not need to be a chair to be listed, however you do need to be a regular 
 | Benjamin Pross (TBC)  | OGC API - Processes SWG  |
 | Jerome Jacovella St Louis  | OGC API - Processes SWG  |
 | Jeff Harrison  | OGC API - Styles SWG  |
+| Clemens Portele  | OGC API - Styles SWG  |
 | Chris Little (TBC)  | EDR API SWG  |
 | Jeff Yutzler | OGC API - Records SWG  |
 | TBA | TBA  |
