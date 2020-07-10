@@ -1,4 +1,4 @@
-This page lists potential Abbreviation Schemes.
+This page lists potential Abbreviation Schemes. The page will be referenced in a Survey sent out to members in July 2020.
 
 ## Scheme 1
 
