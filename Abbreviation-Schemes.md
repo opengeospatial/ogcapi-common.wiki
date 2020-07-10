@@ -19,7 +19,7 @@ This page lists potential Abbreviation Schemes.
 
 | OGC API  | Abbreviation  |
 |---|---|
-| Common  | OAPICom  |
+| Common  | Common  |
 | EDR  | OAPIE  |
 | Features  | OAPIF  |
 | Coverages  |  OAPIC |
@@ -35,7 +35,7 @@ This page lists potential Abbreviation Schemes.
 
 | OGC API  | Abbreviation  |
 |---|---|
-| Common  | OACom  |
+| Common  | Common  |
 | EDR  |  OAE |
 | Features  | OAF  |
 | Coverages  |  OAC |
@@ -46,3 +46,4 @@ This page lists potential Abbreviation Schemes.
 | Records  |  OAR |
 
 
+Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OGC API - Common to avoid confusion with OGC API - Coverages.
