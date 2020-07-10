@@ -1,0 +1,48 @@
+This page lists potential Abbreviation Schemes.
+
+## Scheme 1
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common  |  OACom |
+| EDR  | OAEDR  |
+| Features  | OAFeat  |
+| Coverages  |  OACov |
+| Maps  | OAMap  |
+| Processes |  OAProc |
+| Tiles | OATile  |
+| Styles  | OAStyl  |
+| Records  | OARec  |
+
+
+## Scheme 2
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common  | OAPICom  |
+| EDR  | OAPIE  |
+| Features  | OAPIF  |
+| Coverages  |  OAPIC |
+| Maps  | OAPIM |
+| Processes | OAPIP  |
+| Tiles | OAPIT  |
+| Styles  | OAPIS  |
+| Records  | OAPIR  |
+
+
+
+## Scheme 3
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common  | OACom  |
+| EDR  |  OAE |
+| Features  | OAF  |
+| Coverages  |  OAC |
+| Maps  |  OAM |
+| Processes |  OAP |
+| Tiles | OAT  |
+| Styles  |  OAS |
+| Records  |  OAR |
+
+
