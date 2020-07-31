@@ -13,6 +13,7 @@ This page lists potential Abbreviation Schemes. The page will be referenced in a
 | Tiles | OATile  |
 | Styles  | OAStyl  |
 | Records  | OARec  |
+| Routes | OARou  |
 
 
 ## Scheme 2
@@ -28,6 +29,7 @@ This page lists potential Abbreviation Schemes. The page will be referenced in a
 | Tiles | OAPIT  |
 | Styles  | OAPIS  |
 | Records  | OAPIR  |
+| Routes  | OAPIRo  |
 
 
 
@@ -44,6 +46,37 @@ This page lists potential Abbreviation Schemes. The page will be referenced in a
 | Tiles | OAT  |
 | Styles  |  OAS |
 | Records  |  OAR |
+| Routes  |  OARo |
 
 
 Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OGC API - Common to avoid confusion with OGC API - Coverages.
+
+## Scheme 4
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common  |  CommAPI |
+| EDR  | EDR  |
+| Features  | FAPI  |
+| Coverages  |  CAPI |
+| Maps  | MAPI  |
+| Processes |  PAPI |
+| Tiles | TAPI  |
+| Styles  | SAPI  |
+| Records  | RAPI  |
+| Routes  | RoutAPI  |
+
+## Scheme 5
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common  |  AComm |
+| EDR  | EDR  |
+| Features  | AFS  |
+| Coverages  |  ACS |
+| Maps  | AMS  |
+| Processes |  APS |
+| Tiles | ATS |
+| Styles  | AStyle |
+| Records  | ARS |
+| Routes  | ARoS  |
