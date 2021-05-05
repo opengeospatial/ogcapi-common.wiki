@@ -4,6 +4,7 @@ The new approach for selecting the abbreviation schemes will involve a series of
 
 The rounds of voting will begin on May 21st, 2021 and each round will be open for eight calendar days. The start date of subsequent rounds will be announced in due course. 
 
+A link to the survey form will be displayed on this wiki page when Round 1 opens at 09:00am EDT on May 21st, 2021.
 
 ## Scheme 1
 
