@@ -195,3 +195,17 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 | Records | ORA  |
 | Routes | ORTA  |
 
+## Scheme 13
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common | COA  |
+| EDR | WEA  |
+| Features | WFA  |
+| Coverages | WCA  |
+| Maps | WMA  |
+| Processes | WPA  |
+| Tiles | WTA  |
+| Styles | WSA  |
+| Records | WRA  |
+| Routes | WRTA  |
