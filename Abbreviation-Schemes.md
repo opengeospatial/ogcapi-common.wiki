@@ -180,3 +180,18 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 | Records | OA-Record  |
 | Routes | OA-Route  |
 
+## Scheme 12
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common | OAC  |
+| EDR | OEDA  |
+| Features | OFA  |
+| Coverages | OCA  |
+| Maps | OMA  |
+| Processes | OPA  |
+| Tiles | OTA  |
+| Styles | OSA  |
+| Records | ORA  |
+| Routes | ORTA  |
+
