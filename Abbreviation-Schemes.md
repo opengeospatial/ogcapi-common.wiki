@@ -86,3 +86,97 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 | Styles  | AStyle |
 | Records  | ARS |
 | Routes  | ARoS  |
+
+## Scheme 6
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common | OACommon | 
+| EDR | OAEDR |
+| Features | OAFeatures |
+| Coverages | OACoverages |
+| Maps | OAMaps |
+| Processes | OAProcesses |
+| Tiles | OATiles |
+| Styles | OAStyles |
+| Records | OARecords |
+| Routes | OARoutes |
+
+
+## Scheme 7
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common | OGCCom |
+| EDR | OGCEDR |
+| Features | OGCFeat |
+| Coverages | OGCCov |
+| Maps | OGCMaps |
+| Processes | OGCProc |
+| Tiles | OGCTile |
+| Styles | OGCStyl |
+| Records | OGCRec |
+| Routes | OGCRout |
+
+
+## Scheme 8
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common | OGC API Common  |
+| EDR | OGC API EDR  |
+| Features | OGC API Features  |
+| Coverages | OGC API Coverages  |
+| Maps | OGC API Maps  |
+| Processes | OGC API Processes  |
+| Tiles | OGC API Tiles  |
+| Styles | OGC API Styles  |
+| Records | OGC API Records  |
+| Routes | OGC API Routes  |
+
+## Scheme 9
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common | OCommon (OACommon)  |
+| EDR | OAEDR  |
+| Features | OAF  |
+| Coverages | OAC  |
+| Maps | OAM  |
+| Processes | OAP  |
+| Tiles | OAT  |
+| Styles | OAS  |
+| Records | OAR  |
+| Routes | OARoutes  |
+
+
+## Scheme 10
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common | OA/Com  |
+| EDR | OA/EDR  |
+| Features | OA/Feature  |
+| Coverages | OA/Cov  |
+| Maps | OA/Map  |
+| Processes | OA/Proc  |
+| Tiles | OA/Tile  |
+| Styles | OA/Style  |
+| Records | OA/Record  |
+| Routes | OA/Route  |
+
+## Scheme 11
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common | OA-Com  |
+| EDR | OA-EDR  |
+| Features | OA-Feature  |
+| Coverages | OA-Cov  |
+| Maps | OA-Map  |
+| Processes | OA-Proc  |
+| Tiles | OA-Tile  |
+| Styles | OA-Style  |
+| Records | OA-Record  |
+| Routes | OA-Route  |
+
