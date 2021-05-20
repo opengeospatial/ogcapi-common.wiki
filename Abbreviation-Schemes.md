@@ -1,8 +1,8 @@
-This page lists potential Abbreviation Schemes. 
+This page lists potential Abbreviation Schemes.
 
 The new approach for selecting the abbreviation schemes will involve a series of rounds of voting. At each vote, the abbreviation scheme that receives the least number of votes will be removed from the next round of voting. The rounds of voting will continue until  there is one abbreviation scheme left.
 
-The rounds of voting will begin on May 21st, 2021 and each round will be open for eight calendar days. The start date of subsequent rounds will be announced in due course. 
+The rounds of voting will begin on May 21st, 2021 and each round will be open for eight calendar days. The start date of subsequent rounds will be announced in due course.
 
 A link to the survey form will be displayed on this wiki page when Round 1 opens at 09:00am EDT on May 21st, 2021.
 
@@ -91,7 +91,7 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 
 | OGC API  | Abbreviation  |
 |---|---|
-| Common | OACommon | 
+| Common | OACommon |
 | EDR | OAEDR |
 | Features | OAFeatures |
 | Coverages | OACoverages |
@@ -165,6 +165,8 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 | Records | OA/Record  |
 | Routes | OA/Route  |
 
+[Background information](https://github.com/opengeospatial/ogcapi-common/wiki/Abbreviation_Schemes_10_and11.pdf)
+
 ## Scheme 11
 
 | OGC API  | Abbreviation  |
@@ -179,6 +181,8 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 | Styles | OA-Style  |
 | Records | OA-Record  |
 | Routes | OA-Route  |
+
+[Background information](https://github.com/opengeospatial/ogcapi-common/wiki/Abbreviation_Schemes_10_and11.pdf)
 
 ## Scheme 12
 
