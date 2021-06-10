@@ -4,7 +4,7 @@ The new approach for selecting the abbreviation schemes will involve a series of
 
 The rounds of voting will begin on May 21st, 2021 and each round will be open for eight calendar days. The start date of subsequent rounds will be announced in due course.
 
-Voting in **Round 1** begins at 06:00am EDT on May 21st, 2021 and will close at 06:00am EDT on May 29th, 2021. Cast your vote at https://docs.google.com/forms/d/1olw72tUc-YxfLSf1EcKMFPevgu4BKocuW4Ad7uZQqOY/viewform
+Voting in **Round 2** begins at 06:00am EDT on June 11th, 2021 and will close at 06:00am EDT on June 19th, 2021. Cast your vote at https://docs.google.com/forms/d/1olw72tUc-YxfLSf1EcKMFPevgu4BKocuW4Ad7uZQqOY/viewform
 
 
 
