@@ -196,7 +196,7 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 [Background information](https://github.com/opengeospatial/ogcapi-common/wiki/Abbreviation_Schemes_10_and11.pdf)
 
 
-## Scheme 11
+### Scheme 11
 
 | OGC API  | Abbreviation  |
 |---|---|
