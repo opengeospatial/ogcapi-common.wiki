@@ -6,20 +6,7 @@ The rounds of voting will begin on May 21st, 2021 and each round will be open fo
 
 Voting in **Round 1** begins at 06:00am EDT on May 21st, 2021 and will close at 06:00am EDT on May 29th, 2021. Cast your vote at https://docs.google.com/forms/d/1olw72tUc-YxfLSf1EcKMFPevgu4BKocuW4Ad7uZQqOY/viewform
 
-## Scheme 1
 
-| OGC API  | Abbreviation  |
-|---|---|
-| Common  |  OACom |
-| EDR  | OAEDR  |
-| Features  | OAFeat  |
-| Coverages  |  OACov |
-| Maps  | OAMap  |
-| Processes |  OAProc |
-| Tiles | OATile  |
-| Styles  | OAStyl  |
-| Records  | OARec  |
-| Routes | OARou  |
 
 
 ## Scheme 2
@@ -57,35 +44,6 @@ Voting in **Round 1** begins at 06:00am EDT on May 21st, 2021 and will close at 
 
 Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OGC API - Common to avoid confusion with OGC API - Coverages.
 
-## Scheme 4
-
-| OGC API  | Abbreviation  |
-|---|---|
-| Common  |  CommAPI |
-| EDR  | EDR  |
-| Features  | FAPI  |
-| Coverages  |  CAPI |
-| Maps  | MAPI  |
-| Processes |  PAPI |
-| Tiles | TAPI  |
-| Styles  | SAPI  |
-| Records  | RAPI  |
-| Routes  | RoutAPI  |
-
-## Scheme 5
-
-| OGC API  | Abbreviation  |
-|---|---|
-| Common  |  AComm |
-| EDR  | EDR  |
-| Features  | AFS  |
-| Coverages  |  ACS |
-| Maps  | AMS  |
-| Processes |  APS |
-| Tiles | ATS |
-| Styles  | AStyle |
-| Records  | ARS |
-| Routes  | ARoS  |
 
 ## Scheme 6
 
@@ -134,7 +92,77 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 | Records | OGC API Records  |
 | Routes | OGC API Routes  |
 
-## Scheme 9
+
+
+## Scheme 12
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common | OAC  |
+| EDR | OEDA  |
+| Features | OFA  |
+| Coverages | OCA  |
+| Maps | OMA  |
+| Processes | OPA  |
+| Tiles | OTA  |
+| Styles | OSA  |
+| Records | ORA  |
+| Routes | ORTA  |
+
+
+
+
+## Removed as a result of previous votes
+
+
+### Scheme 1
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common  |  OACom |
+| EDR  | OAEDR  |
+| Features  | OAFeat  |
+| Coverages  |  OACov |
+| Maps  | OAMap  |
+| Processes |  OAProc |
+| Tiles | OATile  |
+| Styles  | OAStyl  |
+| Records  | OARec  |
+| Routes | OARou  |
+
+
+### Scheme 4
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common  |  CommAPI |
+| EDR  | EDR  |
+| Features  | FAPI  |
+| Coverages  |  CAPI |
+| Maps  | MAPI  |
+| Processes |  PAPI |
+| Tiles | TAPI  |
+| Styles  | SAPI  |
+| Records  | RAPI  |
+| Routes  | RoutAPI  |
+
+## Scheme 5
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common  |  AComm |
+| EDR  | EDR  |
+| Features  | AFS  |
+| Coverages  |  ACS |
+| Maps  | AMS  |
+| Processes |  APS |
+| Tiles | ATS |
+| Styles  | AStyle |
+| Records  | ARS |
+| Routes  | ARoS  |
+
+
+### Scheme 9
 
 | OGC API  | Abbreviation  |
 |---|---|
@@ -150,7 +178,7 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 | Routes | OARoutes  |
 
 
-## Scheme 10
+### Scheme 10
 
 | OGC API  | Abbreviation  |
 |---|---|
@@ -166,6 +194,7 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 | Routes | OA/Route  |
 
 [Background information](https://github.com/opengeospatial/ogcapi-common/wiki/Abbreviation_Schemes_10_and11.pdf)
+
 
 ## Scheme 11
 
@@ -184,22 +213,8 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 
 [Background information](https://github.com/opengeospatial/ogcapi-common/wiki/Abbreviation_Schemes_10_and11.pdf)
 
-## Scheme 12
 
-| OGC API  | Abbreviation  |
-|---|---|
-| Common | OAC  |
-| EDR | OEDA  |
-| Features | OFA  |
-| Coverages | OCA  |
-| Maps | OMA  |
-| Processes | OPA  |
-| Tiles | OTA  |
-| Styles | OSA  |
-| Records | ORA  |
-| Routes | ORTA  |
-
-## Scheme 13
+### Scheme 13
 
 | OGC API  | Abbreviation  |
 |---|---|
@@ -213,3 +228,4 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 | Styles | WSA  |
 | Records | WRA  |
 | Routes | WRTA  |
+
