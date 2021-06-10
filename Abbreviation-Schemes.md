@@ -146,7 +146,7 @@ Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OG
 | Records  | RAPI  |
 | Routes  | RoutAPI  |
 
-## Scheme 5
+### Scheme 5
 
 | OGC API  | Abbreviation  |
 |---|---|
