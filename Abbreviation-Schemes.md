@@ -4,8 +4,6 @@ Selection of abbreviation schemes to use with OGC API Standards will involve a s
 
 Voting in **Round 3** begins at 06:00am EDT on June 23rd, 2021 and will close at 06:00am EDT on July 1st, 2021. Cast your vote at https://docs.google.com/forms/d/1fVROvA_nvpNux5gTL9vQQkGN4m0HzHlPYIXuFbOYNHg/viewform?edit_requested=false
 
-The start date of subsequent rounds will be announced in due course.
-
 
 ## Scheme 3
 
