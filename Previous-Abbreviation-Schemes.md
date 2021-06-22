@@ -19,7 +19,7 @@
 
 
 
-## Scheme 2
+### Scheme 2
 
 | OGC API  | Abbreviation  |
 |---|---|
