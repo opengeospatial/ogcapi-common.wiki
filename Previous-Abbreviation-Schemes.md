@@ -18,6 +18,24 @@
 | Routes | OARou  |
 
 
+
+## Scheme 2
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common  | Common  |
+| EDR  | OAPIE  |
+| Features  | OAPIF  |
+| Coverages  |  OAPIC |
+| Maps  | OAPIM |
+| Processes | OAPIP  |
+| Tiles | OAPIT  |
+| Styles  | OAPIS  |
+| Records  | OAPIR  |
+| Routes  | OAPIRo  |
+
+
+
 ### Scheme 4
 
 | OGC API  | Abbreviation  |
