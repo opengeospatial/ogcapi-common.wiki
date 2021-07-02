@@ -66,6 +66,21 @@
 | Records  | ARS |
 | Routes  | ARoS  |
 
+### Scheme 6
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common | OACommon |
+| EDR | OAEDR |
+| Features | OAFeatures |
+| Coverages | OACoverages |
+| Maps | OAMaps |
+| Processes | OAProcesses |
+| Tiles | OATiles |
+| Styles | OAStyles |
+| Records | OARecords |
+| Routes | OARoutes |
+
 
 ### Scheme 9
 
