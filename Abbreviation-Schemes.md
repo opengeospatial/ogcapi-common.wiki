@@ -24,21 +24,6 @@ Voting in **Round 4** begins at 06:00am EDT on July 5th, 2021 and will close at 
 Note that Scheme 2 and 3 intentionally propose Common as the abbreviation for OGC API - Common to avoid confusion with OGC API - Coverages.
 
 
-## Scheme 6
-
-| OGC API  | Abbreviation  |
-|---|---|
-| Common | OACommon |
-| EDR | OAEDR |
-| Features | OAFeatures |
-| Coverages | OACoverages |
-| Maps | OAMaps |
-| Processes | OAProcesses |
-| Tiles | OATiles |
-| Styles | OAStyles |
-| Records | OARecords |
-| Routes | OARoutes |
-
 
 ## Scheme 7
 
