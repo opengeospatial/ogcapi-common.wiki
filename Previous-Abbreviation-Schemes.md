@@ -34,7 +34,7 @@
 | Records  | OAPIR  |
 | Routes  | OAPIRo  |
 
-
+Note that Scheme 2 intentionally proposes Common as the abbreviation for OGC API - Common to avoid confusion with OGC API - Coverages.
 
 ### Scheme 4
 
