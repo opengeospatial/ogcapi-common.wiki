@@ -51,6 +51,26 @@ Note that Scheme 2 intentionally proposes Common as the abbreviation for OGC API
 | Records  | RAPI  |
 | Routes  | RoutAPI  |
 
+
+### Scheme 3
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common  | Common  |
+| EDR  |  OAE |
+| Features  | OAF  |
+| Coverages  |  OAC |
+| Maps  |  OAM |
+| Processes |  OAP |
+| Tiles | OAT  |
+| Styles  |  OAS |
+| Records  |  OAR |
+| Routes  |  OARo |
+
+
+Note that Scheme 3 intentionally proposes Common as the abbreviation for OGC API - Common to avoid confusion with OGC API - Coverages.
+
+
 ### Scheme 5
 
 | OGC API  | Abbreviation  |
