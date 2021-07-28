@@ -5,25 +5,6 @@ Selection of abbreviation schemes to use with OGC API Standards will involve a s
 Voting in **Round 4** begins at 06:00am EDT on July 5th, 2021 and will close at 06:00am EDT on July 13th, 2021. Cast your vote at https://docs.google.com/forms/d/1JNg-TrtN53SQ3Xd9ZZKxnB_OQ1oUkL_DKaDl6NBTNVw/viewform?edit_requested=false
 
 
-## Scheme 3
-
-| OGC API  | Abbreviation  |
-|---|---|
-| Common  | Common  |
-| EDR  |  OAE |
-| Features  | OAF  |
-| Coverages  |  OAC |
-| Maps  |  OAM |
-| Processes |  OAP |
-| Tiles | OAT  |
-| Styles  |  OAS |
-| Records  |  OAR |
-| Routes  |  OARo |
-
-
-Note that Scheme 3 intentionally proposes Common as the abbreviation for OGC API - Common to avoid confusion with OGC API - Coverages.
-
-
 
 ## Scheme 7
 
