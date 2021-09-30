@@ -154,6 +154,22 @@ Note that Scheme 3 intentionally proposes Common as the abbreviation for OGC API
 [Background information](https://github.com/opengeospatial/ogcapi-common/wiki/Abbreviation_Schemes_10_and11.pdf)
 
 
+### Scheme 12
+
+| OGC API  | Abbreviation  |
+|---|---|
+| Common | OAC  |
+| EDR | OEDA  |
+| Features | OFA  |
+| Coverages | OCA  |
+| Maps | OMA  |
+| Processes | OPA  |
+| Tiles | OTA  |
+| Styles | OSA  |
+| Records | ORA  |
+| Routes | ORTA  |
+
+
 ### Scheme 13
 
 | OGC API  | Abbreviation  |
