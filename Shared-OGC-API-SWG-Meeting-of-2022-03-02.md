@@ -18,4 +18,9 @@
 
 16:00 - 16:30 **OGC API - EDR**
 
-Version 1
+*Version 1*
+
+Notes:
+
+* OGC API - DGGS is not listed because it will be covered in the DGGS SWG session, if held.
+* OGC API - Moving Features is not listed because it will be covered in the Moving Features SWG session, if held.
