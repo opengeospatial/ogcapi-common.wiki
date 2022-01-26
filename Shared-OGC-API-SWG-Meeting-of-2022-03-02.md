@@ -1,4 +1,4 @@
-# Tentative Agenda
+# Tentative Agenda (Version 1)
 
 10:30 - 11:00 **OGC API - Styles**
 
@@ -17,8 +17,6 @@
 15:15 - 16:00 **OGC API - Coverages**
 
 16:00 - 16:30 **OGC API - EDR**
-
-*Version 1*
 
 Notes:
 
