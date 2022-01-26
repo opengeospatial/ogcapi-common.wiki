@@ -1,0 +1,21 @@
+# Tentative Agenda
+
+10:30 - 11:00 **OGC API - Common**
+
+11:00 - 11:30 **OGC API - Features**
+
+11:30 - 12:00 **OGC API - Processes**
+
+12:00 - 13:00 **Lunch**
+
+13:00 - 13:45 **OGC API - Records**
+
+13:45 - 14:30 **OGC API - Routes**
+
+14:30 - 15:15 **OGC API - Tiles**
+
+15:15 - 16:00 **OGC API - Coverages**
+
+16:00 - 16:30 **OGC API - EDR**
+
+Version 1
