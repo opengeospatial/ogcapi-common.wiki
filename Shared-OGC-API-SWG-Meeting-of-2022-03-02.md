@@ -1,6 +1,6 @@
 # Tentative Agenda
 
-10:30 - 11:00 **OGC API - Common**
+10:30 - 11:00 **OGC API - Styles**
 
 11:00 - 11:30 **OGC API - Features**
 
@@ -12,7 +12,7 @@
 
 13:45 - 14:30 **OGC API - Routes**
 
-14:30 - 15:15 **OGC API - Tiles**
+14:30 - 15:15 **OGC API - Tiles and Maps**
 
 15:15 - 16:00 **OGC API - Coverages**
 
