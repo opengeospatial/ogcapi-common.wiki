@@ -22,5 +22,6 @@
 
 Notes:
 
+* OGC API - Common is not listed because it is currently the subject of Planning Committee discussion.
 * OGC API - DGGS is not listed because it will be covered in the DGGS SWG session, if held.
 * OGC API - Moving Features is not listed because it will be covered in the Moving Features SWG session, if held.
