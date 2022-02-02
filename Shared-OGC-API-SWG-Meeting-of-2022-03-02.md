@@ -1,4 +1,4 @@
-# Tentative Agenda (Version 2)
+# Final Agenda (Version 2)
 
 10:30 - 11:00 **OGC API - Styles**
 
