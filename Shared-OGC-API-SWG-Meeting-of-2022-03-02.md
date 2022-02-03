@@ -1,10 +1,8 @@
-# Final Agenda 
+# Agenda (version 3)
 
-10:30 - 11:00 **OGC API - Styles**
+10:30 - 11:15 **OGC API - Styles**
 
-11:00 - 11:30 **OGC API - Routes**
-
-11:30 - 12:00 **OGC API - Tiles/Maps**
+11:15 - 12:00 **OGC API - Routes**
 
 12:00 - 13:00 **Lunch**
 
@@ -21,5 +19,6 @@
 Notes:
 
 * OGC API - Common is not listed because it is currently the subject of Planning Committee discussion.
+* OGC API - Maps and OGC API - Tiles will be covered in a separate session on March 1st.
 * OGC API - DGGS is not listed because it will be covered in the DGGS SWG session.
 * OGC API - Moving Features is not listed because it will be covered in the Moving Features SWG session.
