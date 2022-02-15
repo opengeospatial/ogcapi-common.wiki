@@ -10,6 +10,8 @@
 
 13:45 - 14:30 **OGC API - Features**
 
+14:30 - 15:00 **Break**
+
 15:00 - 15:45 **OGC API - Processes**
 
 15:45 - 16:30 **OGC API - Coverages**
