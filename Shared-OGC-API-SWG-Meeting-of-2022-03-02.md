@@ -10,11 +10,11 @@
 
 13:45 - 14:30 **OGC API - Features**
 
-14:30 - 15:15 **OGC API - Processes**
+15:00 - 15:45 **OGC API - Processes**
 
-15:15 - 16:00 **OGC API - Coverages**
+15:45 - 16:30 **OGC API - Coverages**
 
-16:00 - 16:30 **OGC API - Environmental Data Retrieval**
+16:30 - 17:15 **OGC API - Environmental Data Retrieval**
 
 Notes:
 
