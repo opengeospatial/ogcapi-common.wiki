@@ -1,6 +1,6 @@
-# Agenda (version 4)
+# Agenda (version 5)
 
-10:30 - 11:15 **OGC API - Styles**
+10:30 - 11:15 **OGC API - 3D GeoVolumes**
 
 11:15 - 12:00 **OGC API - Routes**
 
