@@ -24,3 +24,4 @@ Notes:
 * OGC API - Maps and OGC API - Tiles will be covered in a separate session on March 1st.
 * OGC API - DGGS is not listed because it will be covered in the DGGS SWG session.
 * OGC API - Moving Features is not listed because it will be covered in the Moving Features SWG session.
+* OGC API - Styles removed from the agenda on 2022-03-01.
