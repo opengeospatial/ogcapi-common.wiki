@@ -1,4 +1,4 @@
-# Agenda (version 5)
+# Agenda (version 6)
 
 10:30 - 11:15 **OGC API - 3D GeoVolumes**
 
