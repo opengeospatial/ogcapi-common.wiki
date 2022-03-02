@@ -6,9 +6,9 @@
 
 12:00 - 13:00 **Lunch**
 
-13:00 - 13:45 **OGC API - Records**
+13:00 - 13:45 **OGC API - Features**
 
-13:45 - 14:30 **OGC API - Features**
+13:45 - 14:30 **OGC API - Records**
 
 14:30 - 15:00 **Break**
 
