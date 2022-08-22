@@ -1,23 +1,23 @@
-8:00am - 8:45am Session 1
+8:00am - 8:45am Session 1 - Enter SWG Name
 
-8:45am - 9:30am Session 2
+8:45am - 9:30am Session 2 - Enter SWG Name
 
 9:30am - 10:30am BREAK
 
-10:30am - 11:15pm Session 3
+10:30am - 11:15pm Session 3 - Enter SWG Name
 
-11:15am - 12:00pm Session 4
+11:15am - 12:00pm Session 4 - Enter SWG Name
 
 12:00pm - 1:00pm LUNCH
 
-1:00pm - 1:45pm Session 5
+1:00pm - 1:45pm Session 5 - Enter SWG Name
 
-1:45pm - 2:30pm Session 6
+1:45pm - 2:30pm Session 6 - Enter SWG Name
 
 2:30pm - 3:00pm BREAK
 
-3:00pm - 4:00pm Session 7
+3:00pm - 4:00pm Session 7 - Enter SWG Name
 
 4:00pm - 4:30pm BREAK
 
-4:30pm - 5:30pm Session8
+4:30pm - 5:30pm Session 8 - Enter SWG Name
