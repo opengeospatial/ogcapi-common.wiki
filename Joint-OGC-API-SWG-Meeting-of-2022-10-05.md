@@ -12,7 +12,7 @@
 
 1:00pm - 1:45pm Session 5 - Enter SWG Name
 
-1:45pm - 2:30pm Session 6 - Enter SWG Name
+1:45pm - 2:30pm Session 6 - OGC API Records
 
 2:30pm - 3:00pm BREAK
 
