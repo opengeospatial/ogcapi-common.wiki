@@ -1,4 +1,4 @@
-8:00am - 8:45am Session 1 - Environmental Data Retrieval API SWG
+8:00am - 8:45am Session 1 - OGC API Environmental Data Retrieval
 
 8:45am - 9:30am Session 2 - Enter SWG Name
 
