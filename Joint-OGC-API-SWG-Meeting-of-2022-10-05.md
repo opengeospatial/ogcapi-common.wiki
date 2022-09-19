@@ -4,7 +4,7 @@
 
 9:30am - 10:30am BREAK
 
-10:30am - 11:15pm Session 3 - Enter SWG Name
+10:30am - 11:15pm Session 3 - OGC API - DGGS
 
 11:15am - 12:00pm Session 4 - OGC API - Coverages
 
