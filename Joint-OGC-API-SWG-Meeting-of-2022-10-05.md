@@ -6,7 +6,7 @@
 
 10:30am - 11:15pm Session 3 - Enter SWG Name
 
-11:15am - 12:00pm Session 4 - Enter SWG Name
+11:15am - 12:00pm Session 4 - OGC API - Coverages
 
 12:00pm - 1:00pm LUNCH
 
@@ -20,4 +20,4 @@
 
 4:00pm - 4:30pm BREAK
 
-4:30pm - 5:30pm Session 8 - Enter SWG Name
+4:30pm - 5:30pm Session 8 - OGC API - Maps / Tiles
