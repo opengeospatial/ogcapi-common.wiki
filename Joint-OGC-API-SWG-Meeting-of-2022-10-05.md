@@ -16,7 +16,7 @@
 
 2:30pm - 3:00pm BREAK
 
-3:00pm - 4:00pm OGC API - Processes
+3:00pm - 4:00pm Session 7 - OGC API - Processes
 
 4:00pm - 4:30pm BREAK
 
