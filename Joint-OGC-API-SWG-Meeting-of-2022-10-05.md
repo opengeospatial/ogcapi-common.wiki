@@ -1,10 +1,10 @@
 8:00am - 8:45am Session 1 - OGC API Environmental Data Retrieval
 
-8:45am - 9:30am Session 2 - DGGS SWG (OGC API - DGGS)
+8:45am - 9:30am Session 2 - OGC API - DGGS
 
 9:30am - 10:30am BREAK
 
-10:30am - 11:15pm Session 3 - Enter SWG Name
+10:30am - 11:15pm Session 3 - OGC SensorThings API
 
 11:15am - 12:00pm Session 4 - OGC API - Coverages
 
