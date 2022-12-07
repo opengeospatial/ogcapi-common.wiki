@@ -16,8 +16,7 @@
 
 **1:20pm - 2:20pm LUNCH**
 
-2:20pm - 3:05pm Session 7 - Add SWG Name
-
+2:20pm - 3:05pm Session 7 - Environmental Data Retrieval
 3:05pm - 3:50pm Session 8 - Features
 
 **3:50pm - 4:10pm BREAK**
