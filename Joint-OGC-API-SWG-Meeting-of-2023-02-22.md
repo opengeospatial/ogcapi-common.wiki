@@ -22,7 +22,7 @@
 
 **3:50pm - 4:10pm BREAK**
 
-4:10pm - 5:00pm Session 8 - Add SWG Name
+4:10pm - 5:00pm Session 8 - OGC API Records
 
 5:00pm - 5:50pm Session 9 - Add SWG Name
 
