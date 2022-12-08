@@ -6,13 +6,13 @@
 
 10:20am - 11:00am Session 3 - Add SWG Name
 
-11:00am - 11:40am Session 4 - Add SWG Name
+11:00am - 11:40am Session 4 - Coverages
 
 **11:40am - 11:50am BREAK**
 
-11:50am - 12:35pm Session 5 - Add SWG Name
+11:50am - 12:35pm Session 5 - Tiles
 
-12:35pm - 1:20pm Session 6 - Add SWG Name
+12:35pm - 1:20pm Session 6 - Maps
 
 **1:20pm - 2:20pm LUNCH**
 
