@@ -24,6 +24,6 @@
 
 4:10pm - 5:00pm Session 8 - OGC API Records SWG
 
-5:00pm - 5:50pm Session 9 - Add SWG Name
+5:00pm - 5:50pm Session 9 - OGC API Processes SWG
 
 5:50pm - 6:00pm Wrap-up & Closing
