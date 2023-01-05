@@ -4,7 +4,7 @@
 
 **9:50am - 10:20am BREAK**
 
-10:20am - 11:00am Session 3 - Add SWG Name
+10:20am - 11:00am Session 3 - Connected Systems
 
 11:00am - 11:40am Session 4 - Coverages
 
