@@ -6,10 +6,6 @@
 
 9:10am - 9:50am Session 2 - Cross SWG Issues
 
-* Issue 1
-* Issue 2
-* Issue 3
-
 **9:50am - 10:20am BREAK**
 
 10:20am - 11:00am Session 3 - Connected Systems
