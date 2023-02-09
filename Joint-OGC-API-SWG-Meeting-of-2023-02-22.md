@@ -1,4 +1,4 @@
-8:30am - 9:10am Session 1
+8:30am - 9:10am Session 1 - Introduction
 
 * Overview of Productboard
 * Overview of Building Blocks Registry
