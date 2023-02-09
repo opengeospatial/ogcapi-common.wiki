@@ -1,6 +1,14 @@
-8:30am - 9:10am Session 1 - Add SWG Name
+8:30am - 9:10am Session 1
 
-9:10am - 9:50am Session 2 - Add SWG Name
+* Overview of Productboard [15 minutes]
+* Overview of Building Blocks Registry [15 minutes]
+* Discussion on Version 2.0 of OGC API Standards [20 minutes]
+
+9:10am - 9:50am Session 2 - Cross SWG Issues
+
+* Issue 1
+* Issue 2
+* Issue 3
 
 **9:50am - 10:20am BREAK**
 
