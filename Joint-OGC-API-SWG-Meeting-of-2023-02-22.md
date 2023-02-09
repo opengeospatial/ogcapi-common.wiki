@@ -1,8 +1,8 @@
 8:30am - 9:10am Session 1
 
-* Overview of Productboard [15 minutes]
-* Overview of Building Blocks Registry [15 minutes]
-* Discussion on Version 2.0 of OGC API Standards [20 minutes]
+* Overview of Productboard
+* Overview of Building Blocks Registry
+* Discussion on Version 2.0 of OGC API Standards
 
 9:10am - 9:50am Session 2 - Cross SWG Issues
 
