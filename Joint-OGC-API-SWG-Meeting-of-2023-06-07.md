@@ -10,9 +10,9 @@
 
 **12:00pm - 01:00pm LUNCH**
 
-01:00pm - 01:45pm Session 5 - OGC API Connected Systems
+01:00pm - 01:45pm Session 5 - TBA
 
-01:45pm - 02:30pm Session 6 - TBA
+01:45pm - 02:30pm Session 6 - OGC API Connected Systems
 
 **02:30pm - 03:00pm BREAK**
 
