@@ -6,7 +6,7 @@
 
 10:30am - 11:15am Session 3 - OGC API Features
 
-11:15am - 12:00pm Session 4 - TBA
+11:15am - 12:00pm Session 4 - OGC API Records
 
 **12:00pm - 01:00pm LUNCH**
 
