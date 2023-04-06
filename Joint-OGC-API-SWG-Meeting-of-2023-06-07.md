@@ -4,7 +4,7 @@
 
 **9:30am - 10:30am BREAK**
 
-10:30am - 11:15am Session 3 - TBA
+10:30am - 11:15am Session 3 - OGC API Features
 
 11:15am - 12:00pm Session 4 - TBA
 
