@@ -1,1 +1,23 @@
-TBA
+08:00am - 08:45am Session 1 - TBA
+
+08:45am - 09:30am Session 2 - TBA
+
+**9:30am - 10:30am BREAK**
+
+10:30am - 11:15am Session 3 - TBA
+
+11:15am - 12:00pm Session 4 - TBA
+
+**12:00pm - 01:00pm LUNCH**
+
+01:00pm - 01:45pm Session 5 - TBA
+
+01:45pm - 02:30pm Session 6 - TBA
+
+**02:30pm - 03:00pm BREAK**
+
+03:00pm - 04:00pm Session 7 - TBA
+
+**04:00pm - 04:30pm BREAK**
+
+04:30pm - 05:30pm Session 8 - TBA
