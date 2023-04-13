@@ -1,4 +1,4 @@
-08:00am - 08:45am Session 1 - TBA
+08:00am - 08:45am Session 1 - OGC API EDR (PubSub Extension) & Connected Systems - TBC
 
 08:45am - 09:30am Session 2 - OGC API Processes
 
