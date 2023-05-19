@@ -16,8 +16,8 @@
 
 **02:30pm - 03:00pm BREAK**
 
-03:00pm - 04:00pm Session 7 - OGC API Coverages
+03:00pm - 04:15pm Session 7 - OGC API Coverages
 
-**04:00pm - 04:30pm BREAK**
+**04:15pm - 04:45pm BREAK**
 
-04:30pm - 05:30pm Session 8 - OGC API DGGS
+04:45pm - 06:00pm Session 8 - OGC API DGGS
