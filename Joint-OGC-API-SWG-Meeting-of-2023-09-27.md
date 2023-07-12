@@ -12,7 +12,7 @@
 
 01:30pm - 02:15pm Session 5 - Maps
 
-02:15pm - 03:00pm Session 6 - TBA
+02:15pm - 03:00pm Session 6 - DGGS
 
 **03:00pm - 03:30pm BREAK**
 
