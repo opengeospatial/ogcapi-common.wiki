@@ -1,6 +1,6 @@
-08:30am - 09:15am Session 1 - TBA
+08:30am - 09:15am Session 1 - OGC API Records
 
-09:15am - 10:00am Session 2 - TBA
+09:15am - 10:00am Session 2 - OGC API Features
 
 **10:00am - 11:00am BREAK**
 
