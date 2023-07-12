@@ -16,7 +16,7 @@
 
 **03:00pm - 03:30pm BREAK**
 
-03:30pm - 04:30pm Session 7 - TBA
+03:30pm - 04:30pm Session 7 - Processes
 
 **04:30pm - 05:00pm BREAK**
 
