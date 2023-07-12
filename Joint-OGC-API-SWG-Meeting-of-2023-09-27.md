@@ -4,13 +4,13 @@
 
 **10:00am - 11:00am BREAK**
 
-11:00am - 11:45am Session 3 - TBA
+11:00am - 11:45am Session 3 - Common
 
-11:45am - 12:30pm Session 4 - TBA
+11:45am - 12:30pm Session 4 - Coverages
 
 **12:30pm - 01:30pm LUNCH**
 
-01:30pm - 02:15pm Session 5 - TBA
+01:30pm - 02:15pm Session 5 - Maps
 
 02:15pm - 03:00pm Session 6 - TBA
 
