@@ -20,4 +20,4 @@
 
 **04:30pm - 05:00pm BREAK**
 
-05:00pm - 06:00pm Session 8 - TBA
+05:00pm - 06:00pm Session 8 - Environmental Data Retrieval (EDR)
