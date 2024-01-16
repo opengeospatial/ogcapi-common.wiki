@@ -4,9 +4,9 @@
 
 **10:30am - 11:00am BREAK**
 
-11:00am - 11:45am Session 3 -
+11:00am - 11:45am Session 3 - OGC API Common
 
-11:45am - 12:30pm Session 4 -
+11:45am - 12:30pm Session 4 - OGC API Maps (and Tiles)
 
 **12:30pm - 01:30pm LUNCH**
 
