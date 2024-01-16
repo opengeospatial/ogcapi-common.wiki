@@ -18,7 +18,9 @@
 
 **03:00pm - 03:30pm BREAK**
 
-03:30pm - 04:30pm Session 7 - 
+03:30pm - 04:15pm Session 7 -
+
+04:15pm - 05:00pm Session 8 - 
 
 **05:00pm - 05:30pm BREAK**
 
