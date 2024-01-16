@@ -16,7 +16,7 @@
 
 **03:00pm - 03:30pm BREAK**
 
-03:30pm - 04:15pm Session 7 - OGC API Features
+03:30pm - 04:15pm Session 7 - Features
 
 04:15pm - 05:00pm Session 8 - 
 
