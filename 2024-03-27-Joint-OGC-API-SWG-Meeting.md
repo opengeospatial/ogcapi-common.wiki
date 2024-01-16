@@ -12,7 +12,7 @@
 
 01:30pm - 02:15pm Session 5 - Environmental Data Retrieval (EDR)
 
-02:15pm - 03:00pm Session 6 - 
+02:15pm - 03:00pm Session 6 - Records
 
 **03:00pm - 03:30pm BREAK**
 
