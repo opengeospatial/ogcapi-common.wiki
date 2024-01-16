@@ -1,4 +1,4 @@
-09:00am - 09:45am Session 1 -  
+09:00am - 09:45am Session 1 -  Processes
 
 09:45am - 10:30am Session 2 -
 
