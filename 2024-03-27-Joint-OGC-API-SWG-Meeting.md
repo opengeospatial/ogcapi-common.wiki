@@ -1,8 +1,6 @@
-09:00am - 09:40am Session 1 -  
+09:00am - 09:45am Session 1 -  
 
-**09:40am - 09:50am BREAK**
-
-09:50am - 10:30am Session 2 -
+09:45am - 10:30am Session 2 -
 
 **10:30am - 11:00am BREAK**
 
