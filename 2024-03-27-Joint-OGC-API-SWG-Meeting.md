@@ -10,7 +10,7 @@
 
 **12:30pm - 01:30pm LUNCH**
 
-01:30pm - 02:15pm Session 5 - 
+01:30pm - 02:15pm Session 5 - Environmental Data Retrieval (EDR)
 
 02:15pm - 03:00pm Session 6 - 
 
