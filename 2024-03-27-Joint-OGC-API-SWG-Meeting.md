@@ -1,6 +1,6 @@
 09:00am - 09:45am Session 1 -  OGC API - Processes
 
-09:45am - 10:30am Session 2 - OGC API - Styles
+09:45am - 10:30am Session 2 - OGC API - Styles (cancelled)
 
 **10:30am - 11:00am BREAK**
 
