@@ -16,7 +16,7 @@
 
 **03:00pm - 03:30pm BREAK**
 
-03:30pm - 04:15pm Session 7 - OGC API - Features (cancelled)
+03:30pm - 04:15pm Session 7 - OGC API - Features compliance testing and certification
 
 04:15pm - 04:30pm Session 8 - OGC API - Connected Systems
 
