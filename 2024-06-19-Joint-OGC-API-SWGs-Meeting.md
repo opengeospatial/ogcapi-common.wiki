@@ -1,4 +1,4 @@
-11:00am - 11:45am Session 1 - TBA
+11:00am - 11:45am Session 1 - OGC API - Processes
 
 11:45am - 12:30pm Session 2 - TBA
 
