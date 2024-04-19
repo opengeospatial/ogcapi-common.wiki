@@ -1,6 +1,6 @@
 11:00am - 11:45am Session 1 - OGC API - Processes
 
-11:45am - 12:30pm Session 2 - TBA
+11:45am - 12:30pm Session 2 - OGC API - Common
 
 **12:30pm - 01:30pm LUNCH**
 
