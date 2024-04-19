@@ -4,9 +4,9 @@
 
 **12:30pm - 01:30pm LUNCH**
 
-01:30pm - 02:15pm Session 3 - TBA
+01:30pm - 02:15pm Session 3 - OGC API - Features 
 
-02:15pm - 03:00pm Session 4 - TBA
+02:15pm - 03:00pm Session 4 - OGC API - Records
 
 **03:00pm - 03:30pm BREAK**
 
