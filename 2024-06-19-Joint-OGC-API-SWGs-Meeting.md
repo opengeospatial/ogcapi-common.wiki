@@ -10,7 +10,7 @@
 
 **03:00pm - 03:30pm BREAK**
 
-03:30pm - 04:15pm Session 5 - TBA
+03:30pm - 04:15pm Session 5 - OGC API - Coverages
 
 04:15pm - 05:00pm Session 6 - TBA
 
