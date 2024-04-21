@@ -12,7 +12,7 @@
 
 03:30pm - 04:15pm Session 5 - OGC API - Coverages
 
-04:15pm - 05:00pm Session 6 - TBA
+04:15pm - 05:00pm Session 6 - OGC API - Moving Features
 
 **05:00pm - 05:30pm BREAK**
 
