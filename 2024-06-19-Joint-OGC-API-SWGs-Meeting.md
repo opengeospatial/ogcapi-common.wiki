@@ -18,4 +18,4 @@
 
 05:30pm - 06:00pm Session 7 - OGC API - EDR
 
-06:00pm - 06:30pm Session 8 - TBA
+06:00pm - 06:30pm Session 8 - OGC API - Maps / Tiles + MapML integration
