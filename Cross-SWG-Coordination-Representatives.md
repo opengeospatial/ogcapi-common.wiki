@@ -5,16 +5,19 @@ You do not need to be a chair to be listed, however you do need to be a regular 
 |  Name | SWG  |
 |---|---|
 | Clemens Portele  | OGC API - Features SWG  |
+| Peter Vretanos? | OGC API - Records SWG  |
 | Joan Maso  | OGC API - Maps SWG  |
 | Jerome Jacovella St Louis  | OGC API - Maps SWG  |
 | Joan Maso  | OGC API - Tiles SWG  |
 | Jerome Jacovella St Louis | OGC API - Tiles SWG  |
-| Stephan Meissl (TBC)  | OGC API - Coverages SWG  |
-| Jerome Jacovella St Louis  | OGC API - Coverages SWG  |
-| Benjamin Pross (TBC)  | OGC API - Processes SWG  |
-| Jerome Jacovella St Louis  | OGC API - Processes SWG  |
-| Jeff Harrison  | OGC API - Styles SWG  |
-| Clemens Portele  | OGC API - Styles SWG  |
-| Chris Little (TBC)  | EDR API SWG  |
-| Jeff Yutzler | OGC API - Records SWG  |
+| Jerome Jacovella St Louis | OGC API - Coverages SWG  |
+| Jerome Jacovella St Louis | OGC API - Processes SWG  |
+| Jerome  Jacovella St Louis| OGC API - DGGS SWG  |
+| Jeff Harrison / Clemens Portele | OGC API - Styles SWG  |
+| Chris Little | EDR API SWG  |
+| KyoungSook Kim (TBC) | OGC API - Moving Features SWG  |
+| Alex Robin (TBC) | OGC API - Connected Systems SWG  |
+| Jeff Harrison (TBC) | OGC API - Routes SWG  |
+| Jeff Harrison (TBC) | OGC API - 3D GeoVolumes SWG  |
+| Alexander Jacob (TBC) | OGC API - GeoDataCubes SWG  |
 | TBA | TBA  |
