@@ -1,4 +1,4 @@
-11:00am - 11:45am Session 1 - OGC API - TBA
+11:00am - 11:45am Session 1 - OGC API - Features
 
 11:45am - 12:30pm Session 2 - OGC API - TBA
 
@@ -18,4 +18,4 @@
 
 05:15pm - 06:00pm Session 7 - OGC API - Processes
 
-06:00pm - 06:30pm Session 8 - OGC API - Features
+06:00pm - 06:30pm Session 8 - OGC API - TBA
