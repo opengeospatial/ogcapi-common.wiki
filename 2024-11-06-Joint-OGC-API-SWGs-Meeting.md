@@ -18,4 +18,4 @@
 
 05:15pm - 06:00pm Session 7 - OGC API - Processes
 
-06:00pm - 06:30pm Session 8 - OGC API - TBA
+06:00pm - 06:30pm Session 8 - OGC API - Records
