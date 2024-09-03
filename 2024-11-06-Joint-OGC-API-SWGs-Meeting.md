@@ -4,7 +4,7 @@
 
 **12:30pm - 01:30pm LUNCH**
 
-01:30pm - 02:15pm Session 3 - OGC API - TBA 
+01:30pm - 02:15pm Session 3 - OGC API - Joins 
 
 02:15pm - 03:00pm Session 4 - OGC API - Coverages
 
