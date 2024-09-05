@@ -1,6 +1,6 @@
 11:00am - 11:45am Session 1 - OGC API - Features
 
-11:45am - 12:30pm Session 2 - OGC API - TBA
+11:45am - 12:30pm Session 2 - OGC API - Styles
 
 **12:30pm - 01:30pm LUNCH**
 
