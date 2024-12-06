@@ -18,39 +18,45 @@ For status, using `candidate` meaning generally agree upon, and `proposed` for r
 |===
 |Annotation               | Description    | Status  | Initially defined by   | Also planned to be used for
 
-| x-ogc-role
+| *x-ogc-role*
 |
-|
-|
-
-| x-ogc-propertySeq
 |
 |
 |
 
-| x-ogc-unit
+| *x-ogc-propertySeq*
 |
-|
-|
-
-| x-ogc-unitLang
 |
 |
 |
 
-| x-ogc-definition
+| *x-ogc-unit*
 |
-|
-|
-
-| x-ogc-collectionId
 |
 |
 |
 
-| x-ogc-uriTemplate
+| *x-ogc-unitLang*
+|
 |
 |
 |
 
+| *x-ogc-definition*
+|
+|
+|
+|
+
+| *x-ogc-collectionId*
+|
+|
+|
+|
+
+| *x-ogc-uriTemplate*
+|
+|
+|
+|
 |===
