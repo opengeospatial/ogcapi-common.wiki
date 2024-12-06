@@ -47,7 +47,7 @@ For status, using `candidate` meaning generally agree upon, and `proposed` for r
 | candidate
 |
 3+| Defined in OGC API - Common - Part 3? proposal
-| x-ogc-nilValues
+| *x-ogc-nilValues*
 | proposed
 |
 3+| Recent proposals
