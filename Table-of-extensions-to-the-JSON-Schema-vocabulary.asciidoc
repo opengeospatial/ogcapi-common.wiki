@@ -14,49 +14,44 @@ These are related issues:
 
 For status, using `candidate` meaning generally agree upon, and `proposed` for recent suggestions requiring more discussions.
 
-[cols="1,1,1,1,1"]
+[cols="1,1,1"]
 |===
-|Annotation               | Description    | Status  | Initially defined by   | Also planned to be used for
+|Keyword                | Status | Description   
 
+3+| Defined in Features - Part 5: Schemas
 | *x-ogc-role*
-|
-|
-|
+| candidate
 |
 
 | *x-ogc-propertySeq*
-|
-|
-|
+| candidate
 |
 
 | *x-ogc-unit*
-|
-|
-|
+| candidate
 |
 
 | *x-ogc-unitLang*
-|
-|
-|
+| candidate
 |
 
 | *x-ogc-definition*
-|
-|
-|
+| candidate
 |
 
 | *x-ogc-collectionId*
-|
-|
-|
+| candidate
 |
 
 | *x-ogc-uriTemplate*
+| candidate
 |
+3+| Defined in OGC API - Common - Part 3? proposal
+| x-ogc-nilValues
+| proposed
 |
-|
+3+| Recent proposals
+| *x-ogc-returnedByDefault*
+| proposed
 |
 |===
