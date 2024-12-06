@@ -53,7 +53,7 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 3+| _Recent proposals_
 | *x-ogc-returnedByDefault*
 | proposed
-| Set to false if propertyis not returned by default (default: true)
+| Set to false if property is not returned by default (default: true)
 
 3+| _Proposed for OGC API - Coverages_
 | *x-ogc-spatialResolution*
