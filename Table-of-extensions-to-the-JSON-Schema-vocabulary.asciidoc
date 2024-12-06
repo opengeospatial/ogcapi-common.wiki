@@ -14,7 +14,7 @@ These are related issues:
 
 For status, using `candidate` meaning generally agree upon, and `proposed` for recent suggestions requiring more discussions.
 
-[cols="1,1,1"]
+[cols="1,1,1,1,1"]
 |===
 |Annotation               | Description    | Status  | Initially defined by   | Also planned to be used for
 
