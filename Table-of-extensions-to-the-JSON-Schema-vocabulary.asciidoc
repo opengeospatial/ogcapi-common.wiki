@@ -12,46 +12,68 @@ These are related issues:
 - https://github.com/opengeospatial/ogcapi-coverages/issues/173
 - https://github.com/opengeospatial/ogcapi-processes/issues/395
 
-For status, using `candidate` meaning generally agree upon, and `proposed` for recent suggestions requiring more discussions.
+For status, using `candidate` meaning generally agreed upon, and `proposed` for recent suggestions requiring more discussions.
 
 [cols="1,1,1"]
 |===
 |Keyword                | Status | Description   
 
-3+| Defined in Features - Part 5: Schemas
+3+| _Defined in Features - Part 5: Schemas_
 | *x-ogc-role*
 | candidate
-|
+| Role of a property (e.g., ID, primary geometry/time, reference)
 
 | *x-ogc-propertySeq*
 | candidate
-|
+| Sequential order of a property (e.g. for CSV, GeoTIFF)
 
 | *x-ogc-unit*
 | candidate
-|
+| Unit of measure (by default in UCUM; URI if unitLang is QUDT)
 
 | *x-ogc-unitLang*
 | candidate
-|
+| Alternate language for unit (e.g., QUDT)
 
 | *x-ogc-definition*
 | candidate
-|
+| Semantic definition (e.g., QUDT https://qudt.org/vocab/quantitykind/AtmosphericPressure)
 
 | *x-ogc-collectionId*
 | candidate
-|
+| A collection ID e.g., if role is reference (NOTE: can be an array)
 
 | *x-ogc-uriTemplate*
 | candidate
-|
-3+| Defined in OGC API - Common - Part 3? proposal
+| A URI template (e.g., as a way to reference a feature with a `{featureId}` template)
+3+| _Defined in OGC API - Common - Part 3? proposal_
 | *x-ogc-nilValues*
 | proposed
-|
-3+| Recent proposals
+| The values representing no data (array)
+3+| _Recent proposals_
 | *x-ogc-returnedByDefault*
 | proposed
-|
+| Set to false if propertyis not returned by default (default: true)
+
+3+| _Proposed for OGC API - Coverages_
+| *x-ogc-spatialResolution*
+| proposed
+| Spatial resolution (in units of the native CRS / cell) applying to this particular field (e.g., higher panchromatic band resolution)
+
+3+| _Proposed for OGC API - Coverages (from OMS)_
+| *x-ogc-observingProcedure*
+| proposed
+| (as defined by OMS: https://umltool.ogc.org/index.php?m=7)
+
+| *x-ogc-observer*
+| proposed
+| (as defined by OMS: https://umltool.ogc.org/index.php?m=7)
+
+| *x-ogc-featureOfInterest*
+| proposed
+| (as defined by OMS: https://umltool.ogc.org/index.php?m=7)
+
+| *x-ogc-platform*
+| proposed
+| (as defined by https://www.w3.org/TR/vocab-ssn/#SOSAPlatform[SOSA], OMS: host)
 |===
