@@ -1,0 +1,56 @@
+This table is an attempt to maintain a list of all `x-ogc-*` JSON Schema vocabulary extensions defined for use by OGC standards.
+
+See the draft https://docs.ogc.org/DRAFTS/23-058r1.html[OGC API - Features - Part 5: Schemas]
+
+and the work done in OGC API - Common which has now been moved out of Part 2, to a proposal for a Part 3?: Schemas: https://github.com/opengeospatial/ogcapi-common/tree/master/proposals/schemas
+
+These are related issues:
+
+- https://github.com/opengeospatial/ogcapi-features/issues/945
+- https://github.com/opengeospatial/ogcapi-features/issues/954
+- https://github.com/opengeospatial/ogcapi-common/issues/334
+- https://github.com/opengeospatial/ogcapi-coverages/issues/173
+- https://github.com/opengeospatial/ogcapi-processes/issues/395
+
+For status, using `candidate` meaning generally agree upon, and `proposed` for recent suggestions requiring more discussions.
+
+[cols="1,1,1"]
+|===
+|Annotation               | Description    | Status  | Initially defined by   | Also planned to be used for
+
+| x-ogc-role
+|
+|
+|
+
+| x-ogc-propertySeq
+|
+|
+|
+
+| x-ogc-unit
+|
+|
+|
+
+| x-ogc-unitLang
+|
+|
+|
+
+| x-ogc-definition
+|
+|
+|
+
+| x-ogc-collectionId
+|
+|
+|
+
+| x-ogc-uriTemplate
+|
+|
+|
+
+|===
