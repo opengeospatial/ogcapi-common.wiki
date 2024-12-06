@@ -57,8 +57,12 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 
 3+| _Proposed for OGC API - Coverages_
 | *x-ogc-spatialResolution*
+| proposedpanchrom
+| Spatial resolution (in units of the native CRS / cell) applying to this particular field (e.g., higher panchromatic band resolution, lower scene classification layer)
+
+| *x-ogc-statistics*
 | proposed
-| Spatial resolution (in units of the native CRS / cell) applying to this particular field (e.g., higher panchromatic band resolution)
+| An object with statistics for this field: `min`, `max`, `average`, `stdDev`
 
 3+| _Proposed for OGC API - Coverages (from OMS)_
 | *x-ogc-observingProcedure*
