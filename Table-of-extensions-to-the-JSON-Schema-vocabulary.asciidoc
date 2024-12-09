@@ -67,17 +67,17 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 3+| _Proposed for OGC API - Coverages (from OMS)_
 | *x-ogc-observingProcedure*
 | proposed
-| (as defined by OMS: https://umltool.ogc.org/index.php?m=7)
+| (as defined by OMS: https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0)
 
 | *x-ogc-observer*
 | proposed
-| (as defined by OMS: https://umltool.ogc.org/index.php?m=7)
+| (as defined by OMS: https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0)
 
 | *x-ogc-featureOfInterest*
 | proposed
-| (as defined by OMS: https://umltool.ogc.org/index.php?m=7)
+| (as defined by OMS: https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0)
 
 | *x-ogc-platform*
 | proposed
-| (as defined by https://www.w3.org/TR/vocab-ssn/#SOSAPlatform[SOSA], OMS: host)
+| (as defined by https://www.w3.org/TR/vocab-ssn/#SOSAPlatform[SOSA], OMS: host https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0)
 |===
