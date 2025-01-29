@@ -16,7 +16,7 @@
 
 **03:00pm - 03:30pm BREAK**
 
-03:30pm - 04:15pm Session 7 - TBA
+03:30pm - 04:15pm Session 7 - OGC API - Processes SWG
 
 04:15pm - 04:45pm Session 8 - TBA
 
