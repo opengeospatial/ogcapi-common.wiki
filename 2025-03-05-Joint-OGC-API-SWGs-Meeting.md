@@ -18,10 +18,10 @@
 
 03:30pm - 04:15pm Session 7 - OGC API - Processes SWG
 
-04:15pm - 04:45pm Session 8 - TBA
+04:15pm - 04:45pm Session 8 - OGC API - Features / JSON-FG
 
 **04:45pm - 05:00pm BREAK**
 
-05:00pm - 05:45pm Session 9 - TBA
+05:00pm - 05:45pm Session 9 - OGC API - Records
 
 05:45pm - 06:00pm Wrap up
