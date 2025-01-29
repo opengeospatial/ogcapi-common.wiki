@@ -1,4 +1,4 @@
-09:00am - 09:45am Session 1 - TBA
+09:00am - 09:45am Session 1 - OGC API - DGGS
 
 09:45am - 10:30am Session 2 - TBA
 
