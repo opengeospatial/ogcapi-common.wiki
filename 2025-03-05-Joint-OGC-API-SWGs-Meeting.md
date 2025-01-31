@@ -4,9 +4,9 @@
 
 **10:30am - 11:00am BREAK**
 
-11:00am - 11:45am Session 3 - TBA
+11:00am - 11:45am Session 3 - OGC API - Common
 
-11:45am - 12:30pm Session 4 - TBA
+11:45am - 12:30pm Session 4 - OGC API - Coverages
 
 **12:30pm - 01:30pm LUNCH**
 
