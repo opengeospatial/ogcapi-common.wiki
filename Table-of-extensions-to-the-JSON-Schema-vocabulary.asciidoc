@@ -64,6 +64,10 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 | proposed
 | An object with statistics for this field: `min`, `max`, `average`, `stdDev`
 
+| *x-ogc-variableType*
+| proposed
+| The type of variable (`continuous`, `categoricalOrdinal`, `categoricalNominal`, `numericalOrdinal`, `numericalNominal`), which notably provides context about proper interpolation methods (see also https://docs.ogc.org/DRAFTS/20-024.html#_uml_class_model[Common - Part 2 UML Diagram])
+
 3+| _Proposed for OGC API - Coverages (from OMS)_
 | *x-ogc-observingProcedure*
 | proposed
