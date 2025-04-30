@@ -8,10 +8,10 @@
 
 02:45pm - 03:30pm Session 4 - EDR 
 * Overview of current status:
-* * Part 1: Core V1.2  (awaiting public RFC)
-* * Part 2: Pub Sub Workflow  V1.0 (published)
-* * Part 3: Restrictive Profile Service Support (draft proposed)
-* * Part 4: Aggregation and Summary Statistics (discussion)
+    * Part 1: Core V1.2  (awaiting public RFC)
+    * Part 2: Pub Sub Workflow  V1.0 (published)
+    * Part 3: Restrictive Profile Service Support (draft proposed)
+    * Part 4: Aggregation and Summary Statistics (discussion)
 *  Any Other Business
 
 **03:30pm - 04:00pm BREAK**
