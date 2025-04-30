@@ -10,9 +10,9 @@
 
 **03:30pm - 04:00pm BREAK**
 
-04:00pm - 04:45pm Session 5 - TBA
+04:00pm - 04:45pm Session 5 - Common
 
-04:45pm - 05:15pm Session 6 - TBA
+04:45pm - 05:15pm Session 6 - Coverages
 
 **05:15pm - 05:30pm BREAK**
 
