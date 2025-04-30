@@ -2,7 +2,7 @@
 
 11:45am - 12:30pm Session 2 - Features
 
-12:30am - 01:00pm Session 3 - TBA
+12:30am - 01:00pm Session 3 - Records
 
 **01:00pm - 02:00pm LUNCH**
 
