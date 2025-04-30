@@ -1,6 +1,6 @@
 11:00am - 11:45am Session 1 - TBA
 
-11:45am - 12:30pm Session 2 - TBA
+11:45am - 12:30pm Session 2 - Features
 
 12:30am - 01:00pm Session 3 - TBA
 
