@@ -18,5 +18,5 @@
 
 **05:15pm - 05:30pm BREAK**
 
-05:30pm - 06:00pm Session 8 - TBA
+05:30pm - 06:30pm Session 8 - TBA
 
