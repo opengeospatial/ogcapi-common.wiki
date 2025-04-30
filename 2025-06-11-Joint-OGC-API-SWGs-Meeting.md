@@ -10,11 +10,11 @@
 
 02:45pm - 03:30pm Session 5 - TBA
 
-**03:00pm - 03:30pm BREAK**
+**03:30pm - 04:00pm BREAK**
 
-03:30pm - 04:15pm Session 6 - TBA
+04:00pm - 04:45pm Session 6 - TBA
 
-04:15pm - 05:15pm Session 7 - TBA
+04:45pm - 05:15pm Session 7 - TBA
 
 **05:15pm - 05:30pm BREAK**
 
