@@ -47,7 +47,7 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 | candidate
 | A URI template (e.g., as a way to reference a feature with a `{featureId}` template)
 3+| _Defined in OGC API - Common - Part 3? proposal_
-| *x-ogc-nilValues*
+| *x-ogc-nullValues*
 | proposed
 | The values representing no data (array)
 3+| _Recent proposals_
