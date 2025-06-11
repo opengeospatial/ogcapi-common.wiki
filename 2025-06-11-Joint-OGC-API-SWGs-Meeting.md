@@ -22,7 +22,7 @@
 
 **05:15pm - 05:30pm BREAK**
 
-05:30pm - 06:00pm Session 7 - Publish-Subscribe
+05:30pm - 06:00pm Session 7 - Connected Systems
 
-06:00pm - 06:30pm Session 8 - Connected Systems
+06:00pm - 06:30pm Session 8 - Publish-Subscribe
 
