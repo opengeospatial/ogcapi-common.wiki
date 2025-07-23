@@ -56,9 +56,9 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 | Set to false if property is not returned by default (default: true) -- we decided to list these in a property of the collection description instead
 
 3+| _Proposed for OGC API - Coverages_
-| *x-ogc-spatialResolution*
+| *x-ogc-resolution*
 | proposed
-| Spatial resolution (in units of the native CRS / cell) applying to this particular field (e.g., higher panchromatic band resolution, lower scene classification layer)
+| Resolution for each dimension (in units of the dimension) applying to this particular field (e.g., higher panchromatic band resolution, lower scene classification layer)
 
 | *x-ogc-statistics*
 | proposed
