@@ -10,9 +10,7 @@
 |	6	|	Put selection criteria behind the ‘?’	|	The conventions described in OGC API — Common Part 1 are also applicable to OGC API — Common Part 2. This includes the use of the “?” to deliminate query parameters from the rest of the URI.
 |	7	|	Error handling and use of HTTP status codes	|	This standard identifies the applicable HTTP status codes and under what conditions they should be returned. Status codes and supporting information are returned in the HTTP response using a reporting structure based on RFC 7807.
 |	8	|	Use explicit list of HTTP status codes	|	[Annex G: HTTP Status Codes](https://docs.ogc.org/DRAFTS/20-024.html#http-status-codes) provides a list of the HTTP status codes that implementers of this standard should be prepared to generate and accept. This list is not exhaustive (see guideline #1).
-|	9	|	Use of HTTP header	|	OGC API Common does not preclude use of HTTP headers where it is appropriate to do so.
-Only standard HTTP headers are used.
-Due to the common use of the HATEOAS pattern in OGC Web APIs, HTTP headers are not always accessible. The use of query parameter overrides is allowed.
+|	9	|	Use of HTTP header	|	OGC API Common does not preclude use of HTTP headers where it is appropriate to do so. Only standard HTTP headers are used. Due to the common use of the HATEOAS pattern in OGC Web APIs, HTTP headers are not always accessible. The use of query parameter overrides is allowed.
 |	10	|	Allow flexible content negotiation	|	IETF [RFC 7231](https://docs.ogc.org/DRAFTS/20-024.html#rfc7231) content negotiation is avalable on all transactions.
 Since the HTTP headers are not always accessible, content negotiation may be performed through a query parameter (see #9).
 |	11	|	Pagination	|	Of the resources defined in API-Common Part 2, only the /collections resource has “listable” content. Paging of this content can be requested by the client if the Simple Query Requirements Class is implemented. Server implementations have the option to implement paging based on internal parameters.
