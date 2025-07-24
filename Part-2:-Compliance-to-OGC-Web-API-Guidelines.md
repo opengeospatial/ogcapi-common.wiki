@@ -4,8 +4,7 @@
 | -- | -- | --
 |	1	|	Don’t reinvent	|		This standard doesn’t define any new concepts. It generalizes concepts defined in other standards so that they can serve as re-usable modules for almost any API standard.
 |	2	|	Keep it simple and intuitive	|	OGC Web APIs are developed using a building block approach. Conformance Classes are defined that encompase requirements sufficient to create a usable software module and no more. Complex APIs are constructed by assembling the applicable Conformance Classes.
-|	3	|	Use well-known resource types	|	Except where unique to a specific Conformance Class, all resources types are IANA or OGC registered types.
-OGC Web API standards do not mandate an encoding. The encodings supported by an API are specified by the corresponding encoding Conformance Classes. All encodings used to-date are IANA registered media types.
+|	3	|	Use well-known resource types	|	Except where unique to a specific Conformance Class, all resources types are IANA or OGC registered types. OGC Web API standards do not mandate an encoding. The encodings supported by an API are specified by the corresponding encoding Conformance Classes. All encodings used to-date are IANA registered media types.
 |	4	|	Construct consistent URIs	|	OGC Web APIs are built from standardized modules using standardized patterns. This modular approach assures that the URIs are consistent across OGC Web APIs.
 OGC Web API Common defines stylistic conventions for query parameters, query values, identifiers, and path elements used to create OGC Web API URIs.
 |	5	|	Use HTTP methods consistent with RFC 7231	|	OGC web APIs are restricted to the HTTP methods defined in IETF [RFC 7231](https://docs.ogc.org/DRAFTS/20-024.html#rfc7231).
@@ -20,9 +19,7 @@ Since the HTTP headers are not always accessible, content negotiation may be per
 |	11	|	Pagination	|	Of the resources defined in API-Common Part 2, only the /collections resource has “listable” content. Paging of this content can be requested by the client if the Simple Query Requirements Class is implemented. Server implementations have the option to implement paging based on internal parameters.
 |	12	|	Processing resources	|	Processing resources are not addressed by this Standard.
 |	13	|	Support metadata	|	Support for metadata is provided through metadata resource links. Specifically the data-meta relationship.
-|	14	|	Consider your security needs	|	While not mandated, use of HTTPS vs. HTTP is encouraged throughout this standard.
-Authentication is not precluded by this standard, but in keeping with guideline #1, this standard does not presume to dictate what authentication methods can be used.
-API-Common — Part 2 only defines GET requests. The security issues associated with CRUD are not applicable to this standard.
+|	14	|	Consider your security needs	|	While not mandated, use of HTTPS vs. HTTP is encouraged throughout this standard. Authentication is not precluded by this standard, but in keeping with guideline #1, this standard does not presume to dictate what authentication methods can be used. API-Common — Part 2 only defines GET requests. The security issues associated with CRUD are not applicable to this standard.
 |	15	|	API description	|	The API definition is provided by API-Common Part 1. It is out of scope for this standard.
 OpenAPI is the only API definition type currently supported.
 |	16	|	Use well-known identifiers	|	IANA identifiers are used where they are available. Where no IANA identifiers are appropriate, OGC registered identifiers are used.
@@ -30,8 +27,7 @@ OGC identifiers are only used after they have been reviewed and approved by the 
 |	17	|	Use explicit relations	|	All relations in this standard are typed using relation types registered in the IANA or the OGC relation type registers.
 |	18	|	Support W3C cross-origin resource sharing	|	This guideline is addressed in OGC API — Common Part 1.
 |	19	|	Resource encodings	|	Conformance classes for both HTML and JSON have been defined. Implementation of both the HTML and JSON Conformance Classes is recommended.
-|	20	|	Good APIs are testable from the beginning	|	The Abstract Test Suite (ATS) for this standard is provided in Annex A.
-The ATS is defined to sufficient level of detail to validate that it is implementable and comprehensive
+|	20	|	Good APIs are testable from the beginning	|	The Abstract Test Suite (ATS) for this standard is provided in Annex A. The ATS is defined to sufficient level of detail to validate that it is implementable and comprehensive
 |	21	|	Specify whether operations are safe and/or idempotent	|	According to IETF [RFC 7231](https://docs.ogc.org/DRAFTS/20-024.html#rfc7231) “the GET, HEAD, OPTIONS, and TRACE methods are defined to be safe.” and the “PUT, DELETE, and safe request methods are idempotent”. All request methods in this standard (GET) are both safe and idempotent.
 |	22	|	Make resources discoverable	|	All resouces defined in this standard can be navigated to through resource links and optional standard paths. All resource links are typed using registered relation types. These links are encoded using a standard link structure that includes the media type, language, and title of the resource.
 |	23	|	Make default behavior explicit	|	This Standard defines the proper and allowed responses for any valid or invalid request.
