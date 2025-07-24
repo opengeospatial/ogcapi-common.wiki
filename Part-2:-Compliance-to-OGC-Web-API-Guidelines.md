@@ -16,8 +16,7 @@
 |	12	|	Processing resources	|	Processing resources are not addressed by this Standard.
 |	13	|	Support metadata	|	Support for metadata is provided through metadata resource links. Specifically the data-meta relationship.
 |	14	|	Consider your security needs	|	While not mandated, use of HTTPS vs. HTTP is encouraged throughout this standard. Authentication is not precluded by this standard, but in keeping with guideline #1, this standard does not presume to dictate what authentication methods can be used. API-Common — Part 2 only defines GET requests. The security issues associated with CRUD are not applicable to this standard.
-|	15	|	API description	|	The API definition is provided by API-Common Part 1. It is out of scope for this standard.
-OpenAPI is the only API definition type currently supported.
+|	15	|	API description	|	The API definition is provided by API-Common Part 1. It is out of scope for this standard. OpenAPI is the only API definition for which a conformance class has been defined by OGC so far.
 |	16	|	Use well-known identifiers	|	IANA identifiers are used where they are available. Where no IANA identifiers are appropriate, OGC registered identifiers are used. OGC identifiers are only used after they have been reviewed and approved by the OGC Naming Authority.
 |	17	|	Use explicit relations	|	All relations in this standard are typed using relation types registered in the IANA or the OGC relation type registers.
 |	18	|	Support W3C cross-origin resource sharing	|	This guideline is addressed in OGC API — Common Part 1.
