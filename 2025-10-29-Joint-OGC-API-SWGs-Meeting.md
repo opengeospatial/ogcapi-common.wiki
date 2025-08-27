@@ -2,6 +2,8 @@
 Project: [OGC API Umbrella SWG](https://portal.ogc.org/?m=projects&a=view&project_id=647)
 * Reserved By: [Gobe Hobona](mailto:ghobona@ogc.org)
 * Facilitator: [Joana Simoes](mailto:jsimoes@ogc.org)
+Session Agenda Items
+* 10:30 AM - 11:00 AM API Processes SWG Reserved By: [Benjamin Pross](mailto:b.pross@52north.org)
 
 ### 1:00 PM - 2:30 PM 
 * Reserved By: [Gobe Hobona](mailto:ghobona@ogc.org) 
