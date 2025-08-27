@@ -1,0 +1,26 @@
+### 10:30 AM - 12:00 PM 
+Project: [OGC API Umbrella SWG](https://portal.ogc.org/?m=projects&a=view&project_id=647)
+* Reserved By: [Gobe Hobona](mailto:ghobona@ogc.org)
+* Facilitator: [Joana Simoes](mailto:jsimoes@ogc.org)
+
+### 1:00 PM - 2:30 PM 
+* Reserved By: [Gobe Hobona](mailto:ghobona@ogc.org) 
+* Facilitator: [Joana Simoes](mailto:jsimoes@ogc.org)
+
+Session Agenda Items
+* 1:00 PM - 1:30 PM EDR API SWG Reserved By: [Chris Little](mailto:chris.little@metoffice.gov.uk)
+
+### 3:00 PM - 4:15 PM
+* Reserved By: [Gobe Hobona](mailto:ghobona@ogc.org)
+* Facilitator: [Joana Simoes](mailto:jsimoes@ogc.org)
+
+Session Agenda Items
+No Agenda Items Set
+
+### 4:30 PM - 5:30 PM
+* Reserved By: [Gobe Hobona](mailto:ghobona@ogc.org)
+* Facilitator: [Joana Simoes](mailto:jsimoes@ogc.org)
+
+Session Agenda Items
+No Agenda Items Set
+
