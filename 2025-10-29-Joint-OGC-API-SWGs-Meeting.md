@@ -12,6 +12,7 @@ Session Agenda Items
 
 Session Agenda Items
 * 1:00 PM - 1:30 PM EDR API SWG Reserved By: [Chris Little](mailto:chris.little@metoffice.gov.uk)
+* 1:30 PM - 2:00 PM PubSub SWG Reserved By: [Tom Kralidis](mailto:tom.kralidis@ec.gc.ca)
 
 ### 3:00 PM - 4:15 PM
 * Reserved By: [Gobe Hobona](mailto:ghobona@ogc.org)
