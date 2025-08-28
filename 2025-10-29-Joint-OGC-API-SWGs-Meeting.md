@@ -5,6 +5,8 @@ Project: [OGC API Umbrella SWG](https://portal.ogc.org/?m=projects&a=view&projec
 
 Session Agenda Items
 * 10:30 AM - 11:00 AM API Processes SWG Reserved By: [Benjamin Pross](mailto:b.pross@52north.org)
+* 11:00 AM - 11:30 AM API Coverages SWG Reserved By: [Jerome St-Louis](mailto:jerome@ecere.com)
+* 11:30 AM - 12:00 AM API Common SWG Reserved By: [Jerome St-Louis](mailto:jerome@ecere.com)
 
 ### 1:00 PM - 2:30 PM 
 * Reserved By: [Gobe Hobona](mailto:ghobona@ogc.org) 
