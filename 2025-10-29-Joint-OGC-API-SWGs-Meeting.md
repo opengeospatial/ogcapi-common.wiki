@@ -11,12 +11,12 @@ Session Agenda Items
 Session Agenda Items
 * 1:00 PM - 1:30 PM OGC API - Environmental Data Retrieval (EDR), Reserved By: Chris Little
 * 1:30 PM - 2:00 PM Publish-Subscribe (PubSub), Reserved By: Tom Kralidis
-* 2:00 PM - 2:30 PM Available
+* 2:00 PM - 2:30 PM OGC API Features, Reserved By: PAV
 
 ### 3:00 PM - 4:15 PM
 
-* 3:00 PM - 3:30 PM Available
-* 3:30 PM - 4:15 PM Available
+* 3:00 PM - 3:30 PM JSON-FG SWG, Reserved By: PAV
+* 3:30 PM - 4:15 PM OGC API Records, Reserved By: PAV
 
 ### 4:30 PM - 5:30 PM
 
