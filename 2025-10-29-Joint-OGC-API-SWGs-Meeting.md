@@ -20,5 +20,5 @@ Session Agenda Items
 
 ### 4:30 PM - 5:30 PM
 
-* 4:30 PM - 5:00 PM Available
+* 4:30 PM - 5:00 PM OGC API - DGGS, Reserved By: Jérôme St-Louis
 * 5:00 PM - 5:30 PM Available
