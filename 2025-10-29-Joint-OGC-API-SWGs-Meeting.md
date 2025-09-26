@@ -15,10 +15,12 @@ Session Agenda Items
 
 ### 3:00 PM - 4:15 PM
 
-* 3:00 PM - 3:30 PM JSON-FG SWG, Reserved By: PAV
+* 3:00 PM - 3:30 PM OGC API - Joins, Reserved By: Panu
 * 3:30 PM - 4:15 PM OGC API Records, Reserved By: PAV
 
 ### 4:30 PM - 5:30 PM
 
 * 4:30 PM - 5:00 PM OGC API - DGGS, Reserved By: Jérôme
 * 5:00 PM - 5:30 PM OGC API - Connected Systems, Reserved by Chris T.
+
+NOTE: The JSON-FG session will be on Tuesday 28 October at 11:15.
