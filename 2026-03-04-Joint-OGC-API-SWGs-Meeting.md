@@ -1,0 +1,23 @@
+9:00 AM - 9:45 AM, OGC API - Records SWG
+
+9:45 AM - 10:30 AM, TBA
+
+10:30 AM - 11:30 AM, Break
+
+11:00 AM - 11:45 AM, OGC API - Processes SWG
+
+11:45 AM - 12:30 PM, TBA
+
+12:30 PM - 1:30 PM, Lunch
+
+1:30 PM - 2:15 PM, OGC API - Joins SWG
+
+2:15 PM - 3:00 PM, TBA
+
+3:00 PM - 3:30 PM, Break
+
+3:30 PM - 4:45 PM, OGC API - Features SWG
+
+4:45 PM - 5:00 PM, Break
+
+5:00 PM - 6:00 PM, TBA
