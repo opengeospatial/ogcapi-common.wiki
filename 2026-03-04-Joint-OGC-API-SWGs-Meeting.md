@@ -12,11 +12,11 @@
 
 1:30 PM - 2:15 PM, OGC API - Joins SWG
 
-2:15 PM - 3:00 PM, TBA
+2:15 PM - 3:00 PM, OGC API - Common
 
 **3:00 PM - 3:30 PM, Break**
 
-3:30 PM - 4:45 PM, TBA
+3:30 PM - 4:45 PM, OGC API - Coverages
 
 **4:45 PM - 5:00 PM, Break**
 
