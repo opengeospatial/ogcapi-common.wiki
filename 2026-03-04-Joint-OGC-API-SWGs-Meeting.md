@@ -20,4 +20,4 @@
 
 **4:45 PM - 5:00 PM, Break**
 
-5:00 PM - 6:00 PM, TBA
+5:00 PM - 5:45 PM, OGC API - Pub/Sub
