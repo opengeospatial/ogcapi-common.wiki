@@ -1,6 +1,6 @@
 9:00 AM - 9:45 AM, OGC API - Records SWG
 
-9:45 AM - 10:30 AM, TBA
+9:45 AM - 10:30 AM, OGC API - Connected Systems SWG
 
 **10:30 AM - 11:00 AM, Break**
 
