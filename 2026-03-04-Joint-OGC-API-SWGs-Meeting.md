@@ -6,7 +6,7 @@
 
 11:00 AM - 11:45 AM, OGC API - Processes SWG
 
-11:45 AM - 12:30 PM, TBA
+11:45 AM - 12:30 PM, OGC API - Features SWG
 
 **12:30 PM - 1:30 PM, Lunch**
 
@@ -16,7 +16,7 @@
 
 **3:00 PM - 3:30 PM, Break**
 
-3:30 PM - 4:45 PM, OGC API - Features SWG
+3:30 PM - 4:45 PM, TBA
 
 **4:45 PM - 5:00 PM, Break**
 
