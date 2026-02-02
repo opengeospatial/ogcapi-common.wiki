@@ -12,7 +12,7 @@
 
 1:30 PM - 2:15 PM, OGC API - Joins SWG
 
-2:15 PM - 3:00 PM, OGC API - Common
+2:15 PM - 3:00 PM, OGC API - Common SWG
 
 **3:00 PM - 3:30 PM, Break**
 
