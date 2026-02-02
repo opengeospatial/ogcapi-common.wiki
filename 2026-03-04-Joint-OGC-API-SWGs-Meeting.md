@@ -2,7 +2,7 @@
 
 9:45 AM - 10:30 AM, TBA
 
-**10:30 AM - 11:30 AM, Break**
+**10:30 AM - 11:00 AM, Break**
 
 11:00 AM - 11:45 AM, OGC API - Processes SWG
 
