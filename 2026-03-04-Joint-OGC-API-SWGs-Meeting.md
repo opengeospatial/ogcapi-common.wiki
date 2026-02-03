@@ -16,7 +16,9 @@
 
 **3:00 PM - 3:30 PM, Break**
 
-3:30 PM - 4:45 PM, OGC API - Coverages SWG
+3:30 PM - 4:00 PM, OGC API - EDR SWG
+
+4:00 PM - 4:45 PM, OGC API - Coverages SWG
 
 **4:45 PM - 5:00 PM, Break**
 
