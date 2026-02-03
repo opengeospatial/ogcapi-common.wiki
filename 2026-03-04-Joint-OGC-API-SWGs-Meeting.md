@@ -22,4 +22,4 @@
 
 **4:45 PM - 5:00 PM, Break**
 
-5:00 PM - 6:00 PM, OGC API - Pub/Sub
+5:00 PM - 6:00 PM, OGC API - Pub/Sub SWG
