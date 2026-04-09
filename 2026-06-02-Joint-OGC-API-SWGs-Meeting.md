@@ -1,6 +1,6 @@
-10:30 AM - 11:15 AM, Session 1 - OGC API - Coverages_
+10:30 AM - 11:15 AM, Session 1 - OGC API - Coverages
 
-11:15 AM - 12:00 PM, Session 2 - OGC API - Common_
+11:15 AM - 12:00 PM, Session 2 - OGC API - Common
 
 **12:00 PM - 1:30 PM, Lunch**
 
