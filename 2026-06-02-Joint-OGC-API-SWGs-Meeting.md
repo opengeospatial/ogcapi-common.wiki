@@ -1,18 +1,18 @@
-10:30 AM - 11:15 AM, Session 1 - _Name of OGC API Standard_
+10:30 AM - 11:15 AM, Session 1 - OGC API - Coverages_
 
-11:15 AM - 12:00 PM, Session 2 - _Name of OGC API Standard_
+11:15 AM - 12:00 PM, Session 2 - OGC API - Common_
 
 **12:00 PM - 1:30 PM, Lunch**
 
-1:30 PM - 2:15 PM, Session 3 - _Name of OGC API Standard_
+1:30 PM - 2:15 PM, Session 3 - OGC API - Styles
 
 2:15 PM - 3:00 PM, Session 4 - OGC API Features
 
 **3:00 PM - 3:30 PM, Break**
 
-3:30 PM - 4:00 PM, Session 5 - _Name of OGC API Standard_
+3:30 PM - 4:00 PM, Session 5 - OGC API - 3D GeoVolumes
 
-4:00 PM - 4:30 PM, Session 6 - _Name of OGC API Standard_
+4:00 PM - 4:30 PM, Session 6 - OGC API - DGGS
 
 **4:30 PM - 4:45 PM, Break**
 
