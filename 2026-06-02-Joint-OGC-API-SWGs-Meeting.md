@@ -16,4 +16,6 @@
 
 **4:30 PM - 4:45 PM, Break**
 
-4:45 PM - 5:45 PM, Session 7 - _Name of OGC API Standard_
+4:45 PM - 5:15 PM, Session 7 - _Name of OGC API Standard_
+
+5:15 PM - 5:45 PM, Session 8 - _Name of OGC API Standard_
