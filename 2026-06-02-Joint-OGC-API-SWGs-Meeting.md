@@ -18,4 +18,4 @@
 
 4:45 PM - 5:15 PM, Session 7 - OGC API Joins
 
-5:15 PM - 5:45 PM, Session 8 - RESERVED
+5:15 PM - 5:45 PM, Session 8 - OGC API Environmental Data Retrieval (EDR)
