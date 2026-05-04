@@ -8,6 +8,10 @@
 
 2:15 PM - 3:00 PM, Session 4 - OGC API Features
 
+Topics:
+- [New Proposal: Atomic and Batch Transactions](https://docs.ogc.org/DRAFTS/26-018.html)
+- [New Proposal: Versioned Features](https://github.com/opengeospatial/ogcapi-features/blob/master/proposals/versioned-features.md)
+
 **3:00 PM - 3:30 PM, Break**
 
 3:30 PM - 4:00 PM, Session 5 - OGC API 3D GeoVolumes
