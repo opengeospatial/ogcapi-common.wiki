@@ -24,6 +24,6 @@ Topics:
 
 5:15 PM - 5:45 PM, Session 8 - OGC API Environmental Data Retrieval (EDR)
 
-                              Progress on EDR Part 3: Service Profiles, and Profile Builder tool, Building Blocks
-
-                              Plans for EDR Parts 4/5 and Part 1: Core V1.3 Stats & Aggregations, Building Blocks 
+Topics:
+- Progress on EDR Part 3: Service Profiles, and Profile Builder tool, Building Blocks
+- Plans for EDR Parts 4/5 and Part 1: Core V1.3 Stats & Aggregations, Building Blocks 
