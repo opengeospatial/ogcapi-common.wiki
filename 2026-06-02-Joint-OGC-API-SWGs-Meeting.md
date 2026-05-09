@@ -1,19 +1,20 @@
 10:30 AM - 11:15 AM, Session 1 - OGC API Coverages
 ```
 Topics:
-- Status update
+- OGC API - Coverages - Part 1: Core Update and OAB review request
+- Charter Update ( https://github.com/opengeospatial/ogcapi-coverages/issues/227 )
 ```
 11:15 AM - 12:00 PM, Session 2 - OGC API Common
 ```
 Topics:
-- Status update
+- OGC API - Common - Part 4: Discovery within many collections Update and OAB review request
 ```
 **12:00 PM - 1:30 PM, Lunch**
 
 1:30 PM - 2:15 PM, Session 3 - OGC API Styles
 ```
 Topics:
-- Status update
+- OGC API - Styles - Part 1: Core Update, discussions (possible OAB review request)
 ```
 2:15 PM - 3:00 PM, Session 4 - OGC API Features
 ```
@@ -26,7 +27,8 @@ Topics:
 3:30 PM - 4:00 PM, Session 5 - OGC API 3D GeoVolumes
 ```
 Topics:
-- Status update
+- OGC API - 3D GeoVolumes - Part 1: Core Update (review of new Tiles-based requirements class)
+- Discussions of changes needed for 3D Tiles 2.0
 ```
 4:00 PM - 4:30 PM, Session 6 - OGC API DGGS
 ```
