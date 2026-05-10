@@ -33,7 +33,8 @@ Topics:
 4:00 PM - 4:30 PM, Session 6 - OGC API DGGS
 ```
 Topics:
-- Status update
+- Updates to DGGRS Definition Document JSON Schema
+- Rounding out the dimensionality range defined by the core data model - 1D DGGRS
 ```
 **4:30 PM - 4:45 PM, Break**
 
