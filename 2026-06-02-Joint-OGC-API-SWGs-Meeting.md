@@ -4,19 +4,30 @@ Topics:
 - OGC API - Coverages - Part 1: Core Update and OAB review request
 - Charter Update ( https://github.com/opengeospatial/ogcapi-coverages/issues/227 )
 ```
-11:15 AM - 12:00 PM, Session 2 - OGC API Common
+11:15 AM - 11:45 PM, Session 2 - OGC API Common
 ```
 Topics:
 - OGC API - Common - Part 4: Discovery within many collections Update and OAB review request
 ```
+11:45 AM - 12:00 PM, Session 3 - OGC API Records
+```
+Topics:
+- OGC API - Records status update
+```
 **12:00 PM - 1:30 PM, Lunch**
 
-1:30 PM - 2:15 PM, Session 3 - OGC API Styles
+1:30 PM - 1:45 PM, Session 4 - OGC API Records continuation
+```
+Topics:
+- OGC API - Records status update
+```
+
+1:45 PM - 2:15 PM, Session 5 - OGC API Styles
 ```
 Topics:
 - OGC API - Styles - Part 1: Core Update, discussions (possible OAB review request)
 ```
-2:15 PM - 3:00 PM, Session 4 - OGC API Features
+2:15 PM - 3:00 PM, Session 6 - OGC API Features
 ```
 Topics:
 - [New Proposal: Atomic and Batch Transactions](https://docs.ogc.org/DRAFTS/26-018.html)
@@ -24,13 +35,13 @@ Topics:
 ```
 **3:00 PM - 3:30 PM, Break**
 
-3:30 PM - 4:00 PM, Session 5 - OGC API 3D GeoVolumes
+3:30 PM - 4:00 PM, Session 7 - OGC API 3D GeoVolumes
 ```
 Topics:
 - OGC API - 3D GeoVolumes - Part 1: Core Update (review of new Tiles-based requirements class)
 - Discussions of changes needed for 3D Tiles 2.0
 ```
-4:00 PM - 4:30 PM, Session 6 - OGC API DGGS
+4:00 PM - 4:30 PM, Session 8 - OGC API DGGS
 ```
 Topics:
 - Updates to DGGRS Definition Document JSON Schema
@@ -38,12 +49,12 @@ Topics:
 ```
 **4:30 PM - 4:45 PM, Break**
 
-4:45 PM - 5:15 PM, Session 7 - OGC API Joins
+4:45 PM - 5:15 PM, Session 9 - OGC API Joins
 ```
 Topics:
 - Status update
 ```
-5:15 PM - 5:45 PM, Session 8 - OGC API Environmental Data Retrieval (EDR)
+5:15 PM - 5:45 PM, Session 10 - OGC API Environmental Data Retrieval (EDR)
 ```
 Topics:
 - Progress on EDR Part 3: Service Profiles, and Profile Builder tool, Building Blocks
