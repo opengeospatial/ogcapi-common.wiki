@@ -1,4 +1,4 @@
-10:30 AM - 11:15 AM, Session 1 - OGC API Coverages
+*10:30 AM - 11:15 AM, Session 1 - OGC API Coverages*
 ```
 Topics:
 - OGC API - Coverages - Part 1: Core Update and OAB review request
@@ -6,14 +6,14 @@ Topics:
 ```
 Chair(s): Jérôme Jacovella-St-Louis
 
-11:15 AM - 11:45 PM, Session 2 - OGC API Common
+*11:15 AM - 11:45 PM, Session 2 - OGC API Common*
 ```
 Topics:
 - OGC API - Common - Part 4: Discovery within many collections Update and OAB review request
 ```
 Chair(s): Joan Masó, Jérôme Jacovella-St-Louis
 
-11:45 AM - 12:00 PM, Session 3 - OGC API Records
+*11:45 AM - 12:00 PM, Session 3 - OGC API Records*
 ```
 Topics:
 - OGC API - Records status update
@@ -22,21 +22,21 @@ Chair(s): Panagiotis (Peter) A. Vretanos
 
 **12:00 PM - 1:30 PM, Lunch**
 
-1:30 PM - 1:45 PM, Session 4 - OGC API Records continuation
+*1:30 PM - 1:45 PM, Session 4 - OGC API Records continuation*
 ```
 Topics:
 - OGC API - Records status update
 ```
 Chair(s): Panagiotis (Peter) A. Vretanos
 
-1:45 PM - 2:15 PM, Session 5 - OGC API Styles
+*1:45 PM - 2:15 PM, Session 5 - OGC API Styles*
 ```
 Topics:
 - OGC API - Styles - Part 1: Core Update, discussions (possible OAB review request)
 ```
 Chair(s): Jeff Harrison, Panagiotis (Peter) A. Vretanos
 
-2:15 PM - 3:00 PM, Session 6 - OGC API Features
+*2:15 PM - 3:00 PM, Session 6 - OGC API Features*
 ```
 Topics:
 - [New Proposal: Atomic and Batch Transactions](https://docs.ogc.org/DRAFTS/26-018.html)
@@ -55,7 +55,7 @@ Topics:
 ```
 Chair(s): Jeff Harrison
 
-4:00 PM - 4:30 PM, Session 8 - OGC API DGGS
+*4:00 PM - 4:30 PM, Session 8 - OGC API DGGS*
 ```
 Topics:
 - Updates to DGGRS Definition Document JSON Schema
@@ -74,7 +74,7 @@ Topics:
 Chairs: Panu Muhli
 
 
-5:15 PM - 5:45 PM, Session 10 - OGC API Environmental Data Retrieval (EDR)
+*5:15 PM - 5:45 PM, Session 10 - OGC API Environmental Data Retrieval (EDR)*
 ```
 Topics:
 - Progress on EDR Part 3: Service Profiles, and Profile Builder tool, Building Blocks
