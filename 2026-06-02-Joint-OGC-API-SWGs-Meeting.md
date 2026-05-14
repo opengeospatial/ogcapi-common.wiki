@@ -47,7 +47,7 @@ Chair(s): Clemens Portele, Panagiotis (Peter) A. Vretanos
 
 **3:00 PM - 3:30 PM, Break**
 
-3:30 PM - 4:00 PM, Session 7 - OGC API 3D GeoVolumes
+*3:30 PM - 4:00 PM, Session 7 - OGC API 3D GeoVolumes*
 ```
 Topics:
 - OGC API - 3D GeoVolumes - Part 1: Core Update (review of new Tiles-based requirements class)
@@ -66,7 +66,7 @@ Chair(s): Matt Purss, Alexander Kmoch, Fuhu Ren, Jérôme Jacovella-St-Louis
 
 **4:30 PM - 4:45 PM, Break**
 
-4:45 PM - 5:15 PM, Session 9 - OGC API Joins
+*4:45 PM - 5:15 PM, Session 9 - OGC API Joins*
 ```
 Topics:
 - Status update
