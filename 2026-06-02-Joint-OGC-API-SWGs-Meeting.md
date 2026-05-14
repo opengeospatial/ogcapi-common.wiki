@@ -34,7 +34,7 @@ Chair(s): Panagiotis (Peter) A. Vretanos
 Topics:
 - OGC API - Styles - Part 1: Core Update, discussions (possible OAB review request)
 ```
-Chair(s): Jérôme Jacovella-St-Louis
+Chair(s): Jeff Harrison, Panagiotis (Peter) A. Vretanos
 
 2:15 PM - 3:00 PM, Session 6 - OGC API Features
 ```
@@ -53,7 +53,7 @@ Topics:
 - OGC API - 3D GeoVolumes - Part 1: Core Update (review of new Tiles-based requirements class)
 - Discussions of changes needed for 3D Tiles 2.0
 ```
-Chair(s): 
+Chair(s): Jeff Harrison
 
 4:00 PM - 4:30 PM, Session 8 - OGC API DGGS
 ```
@@ -61,7 +61,7 @@ Topics:
 - Updates to DGGRS Definition Document JSON Schema
 - Rounding out the dimensionality range defined by the core data model - 1D DGGRS
 ```
-Chair(s): Matt Purss
+Chair(s): Matt Purss, Alexander Kmoch, Fuhu Ren, Jérôme Jacovella-St-Louis
 
 
 **4:30 PM - 4:45 PM, Break**
@@ -80,4 +80,4 @@ Topics:
 - Progress on EDR Part 3: Service Profiles, and Profile Builder tool, Building Blocks
 - Plans for EDR Parts 4/5 and Part 1: Core V1.3 Stats & Aggregations, Building Blocks 
 ```
-Chairs: Chris Little
+Chairs: Chris Little, Peng Yue, Dave Blodgett
