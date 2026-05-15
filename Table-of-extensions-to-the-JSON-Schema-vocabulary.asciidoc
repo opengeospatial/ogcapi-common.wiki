@@ -18,7 +18,7 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 |===
 |Keyword                | Status | Description   
 
-3+| _Defined in Features - Part 5: Schemas_
+3+| _Defined in Common - Part 3 / Features - Part 5: Schemas_
 | *x-ogc-role*
 | candidate
 | Role of a property (e.g., ID, primary geometry/time, reference)
@@ -46,15 +46,14 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 | *x-ogc-uriTemplate*
 | candidate
 | A URI template (e.g., as a way to reference a feature with a `{featureId}` template)
-3+| _Defined in OGC API - Common - Part 3? proposal_
-| *x-ogc-nullValues*
-| proposed
-| The values representing no data (array)
-3+| _Recent proposals_
-| *x-ogc-returnedByDefault*
-| deprecated
-| Set to false if property is not returned by default (default: true) -- we decided to list these in a property of the collection description instead
 
+| *x-ogc-nullValues*
+| candidate
+| Values considered null, but which for some reason are represented by a value in the value domain of the data type of the property.
+
+| *x-ogc-codelistUri*
+| candidate
+| A reference to a codelist.
 3+| _Proposed for OGC API - Coverages_
 | *x-ogc-resolution*
 | proposed
@@ -68,7 +67,6 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 | proposed
 | The type of variable (`continuous`, `categoricalOrdinal`, `categoricalNominal`, `numericalOrdinal`, `numericalNominal`), which notably provides context about proper interpolation methods (see also https://docs.ogc.org/DRAFTS/20-024.html#_uml_class_model[Common - Part 2 UML Diagram])
 
-3+| _Proposed for OGC API - Coverages (from OMS)_
 | *x-ogc-observingProcedure*
 | proposed
 | (as defined by https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
