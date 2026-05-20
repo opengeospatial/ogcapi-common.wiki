@@ -1,8 +1,6 @@
 This table is an attempt to maintain a list of all `x-ogc-*` JSON Schema vocabulary extensions defined for use by OGC standards.
 
-See the draft https://docs.ogc.org/DRAFTS/23-058r1.html[OGC API - Features - Part 5: Schemas]
-
-and the work done in OGC API - Common which has now been moved out of Part 2, to a proposal for a Part 3?: Schemas: https://github.com/opengeospatial/ogcapi-common/tree/master/proposals/schemas
+See the https://docs.ogc.org/is/23-058r2/23-058r2.html[OGC API - Common - Part 3: Schemas] (aka OGC API - Features - Part 5)
 
 These are related issues:
 
