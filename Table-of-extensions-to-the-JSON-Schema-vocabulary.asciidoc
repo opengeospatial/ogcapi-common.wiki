@@ -37,7 +37,7 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 
 | *x-ogc-definition*
 | candidate
-| Semantic definition (e.g., QUDT https://qudt.org/vocab/quantitykind/AtmosphericPressure)
+| Semantic definition (e.g., QUDT https://qudt.org/vocab/quantitykind/AtmosphericPressure, NERC https://vocab.nerc.ac.uk/standard_name/height_above_reference_ellipsoid)
 
 | *x-ogc-collectionId*
 | candidate
@@ -61,7 +61,7 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 
 | *x-ogc-statistics*
 | proposed
-| An object with statistics for this field: `min`, `max`, `average`, `stdDev`
+| An object with statistics for this field: `min`, `max`, `avg`, `stdDev`
 
 | *x-ogc-variableType*
 | proposed
