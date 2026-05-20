@@ -18,39 +18,39 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 
 3+| _Defined in Common - Part 3 / Features - Part 5: Schemas_
 | *x-ogc-role*
-| candidate
+| published
 | Role of a property (e.g., ID, primary geometry/time, reference)
 
 | *x-ogc-propertySeq*
-| candidate
+| published
 | Sequential order of a property (e.g. for CSV, GeoTIFF)
 
 | *x-ogc-unit*
-| candidate
+| published
 | Unit of measure (by default in UCUM; URI if unitLang is QUDT)
 
 | *x-ogc-unitLang*
-| candidate
+| published
 | Alternate language for unit (e.g., QUDT)
 
 | *x-ogc-definition*
-| candidate
+| published
 | Semantic definition (e.g., QUDT https://qudt.org/vocab/quantitykind/AtmosphericPressure, NERC https://vocab.nerc.ac.uk/standard_name/height_above_reference_ellipsoid)
 
 | *x-ogc-collectionId*
-| candidate
+| published
 | A collection ID e.g., if role is reference (NOTE: can be an array)
 
 | *x-ogc-uriTemplate*
-| candidate
+| published
 | A URI template (e.g., as a way to reference a feature with a `{featureId}` template)
 
 | *x-ogc-nullValues*
-| candidate
+| published
 | Values considered null, but which for some reason are represented by a value in the value domain of the data type of the property.
 
 | *x-ogc-codelistUri*
-| candidate
+| published
 | A reference to a codelist.
 3+| _Proposed for OGC API - Coverages_
 | *x-ogc-resolution*
