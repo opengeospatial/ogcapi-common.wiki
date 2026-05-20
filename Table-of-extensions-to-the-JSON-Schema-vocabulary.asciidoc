@@ -56,30 +56,30 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 | A reference to a codelist.
 3+| _Proposed for OGC API - Coverages_
 | *x-ogc-resolution*
-| proposed
+| candidate
 | Resolution for each dimension (in units of the dimension) applying to this particular field (e.g., higher panchromatic band resolution, lower scene classification layer)
 
 | *x-ogc-statistics*
-| proposed
+| candidate
 | An object with statistics for this field: `min`, `max`, `avg`, `stdDev`
 
 | *x-ogc-variableType*
-| proposed
+| candidate
 | The type of variable (`continuous`, `categoricalOrdinal`, `categoricalNominal`, `numericalOrdinal`, `numericalNominal`), which notably provides context about proper interpolation methods (see also https://docs.ogc.org/DRAFTS/20-024.html#_uml_class_model[Common - Part 2 UML Diagram])
 
 | *x-ogc-observingProcedure*
-| proposed
+| candidate
 | A workflow, protocol, plan, algorithm, or technique specifying how to execute an observation (as defined by https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
 
 | *x-ogc-observer*
-| proposed
+| candidate
 | The active entity—such as a sensor, device, algorithm, or person—that executes the observing procedure to estimate the value of an observed property (as defined by https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
 
 | *x-ogc-featureOfInterest*
-| proposed
+| candidate
 | The real-world entity whose property is being observed and estimated (as defined by https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
 
 | *x-ogc-platform*
-| proposed
+| candidate
 | An entity that hosts other entities, such as sensors, actuators, samplers, or other platforms (as defined by https://www.w3.org/TR/vocab-ssn/#SOSAPlatform[SOSA], https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
 |===
