@@ -20,23 +20,23 @@ Topics:
 ```
 Chair(s): Panagiotis (Peter) A. Vretanos
 
-**12:00 PM - 1:30 PM, Lunch**
+**12:00 PM - 1:00 PM, Lunch**
 
-*1:30 PM - 1:45 PM, Session 4 - OGC API Records continuation*
+*1:00 PM - 1:15 PM, Session 4 - OGC API Records continuation*
 ```
 Topics:
 - OGC API - Records status update
 ```
 Chair(s): Panagiotis (Peter) A. Vretanos
 
-*1:45 PM - 2:15 PM, Session 5 - OGC API Styles*
+*1:15 PM - 1:45 PM, Session 5 - OGC API Styles*
 ```
 Topics:
 - OGC API - Styles - Part 1: Core Update, discussions (possible OAB review request)
 ```
 Chair(s): Jeff Harrison, Panagiotis (Peter) A. Vretanos
 
-*2:15 PM - 3:00 PM, Session 6 - OGC API Features*
+*1:45 PM - 2:30 PM, Session 6 - OGC API Features*
 ```
 Topics:
 - [New Proposal: Atomic and Batch Transactions](https://docs.ogc.org/DRAFTS/26-018.html)
@@ -45,9 +45,9 @@ Topics:
 Chair(s): Clemens Portele, Panagiotis (Peter) A. Vretanos
 
 
-**3:00 PM - 3:30 PM, Break**
+**2:30 PM - 2:45 PM, Break**
 
-*3:30 PM - 4:00 PM, Session 7 - OGC API 3D GeoVolumes*
+*2:45 PM - 3:15 PM, Session 7 - OGC API 3D GeoVolumes*
 ```
 Topics:
 - OGC API - 3D GeoVolumes - Part 1: Core Update (review of new Tiles-based requirements class)
@@ -55,7 +55,7 @@ Topics:
 ```
 Chair(s): Jeff Harrison
 
-*4:00 PM - 4:30 PM, Session 8 - OGC API DGGS*
+*3:15 PM - 3:45 PM, Session 8 - OGC API DGGS*
 ```
 Topics:
 - Updates to DGGRS Definition Document JSON Schema
@@ -64,9 +64,9 @@ Topics:
 Chair(s): Matt Purss, Alexander Kmoch, Fuhu Ren, Jérôme Jacovella-St-Louis
 
 
-**4:30 PM - 4:45 PM, Break**
+**3:45 PM - 4:00 PM, Break**
 
-*4:45 PM - 5:15 PM, Session 9 - OGC API Joins*
+*4:00 PM - 4:30 PM, Session 9 - OGC API Joins*
 ```
 Topics:
 - Status update
@@ -74,7 +74,7 @@ Topics:
 Chairs: Panu Muhli
 
 
-*5:15 PM - 5:45 PM, Session 10 - OGC API Environmental Data Retrieval (EDR)*
+*4:30 PM - 5:00 PM, Session 10 - OGC API Environmental Data Retrieval (EDR)*
 ```
 Topics:
 - Progress on EDR Part 3: Service Profiles, and Profile Builder tool, Building Blocks
