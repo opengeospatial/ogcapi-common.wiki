@@ -67,17 +67,17 @@ For status, using `candidate` meaning generally agreed upon, and `proposed` for 
 
 | *x-ogc-observingProcedure*
 | candidate
-| A workflow, protocol, plan, algorithm, or technique specifying how to execute an observation (as defined by https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
+| URI for a workflow, protocol, plan, algorithm, or technique specifying how to execute an observation (as defined by https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
 
 | *x-ogc-observer*
 | candidate
-| The active entity—such as a sensor, device, algorithm, or person—that executes the observing procedure to estimate the value of an observed property (as defined by https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
+| URI for the active entity—such as a sensor, device, algorithm, or person—that executes the observing procedure to estimate the value of an observed property (as defined by https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
 
 | *x-ogc-featureOfInterest*
 | candidate
-| The real-world entity whose property is being observed and estimated (as defined by https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
+| URI for the real-world entity whose property is being observed and estimated (as defined by https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
 
 | *x-ogc-platform*
 | candidate
-| An entity that hosts other entities, such as sensors, actuators, samplers, or other platforms (as defined by https://www.w3.org/TR/vocab-ssn/#SOSAPlatform[SOSA], https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
+| URI for an entity that hosts other entities, such as sensors, actuators, samplers, or other platforms (as defined by https://www.w3.org/TR/vocab-ssn/#SOSAPlatform[SOSA], https://umltool.ogc.org/index.php?m=7&o=E4AB825E-0D02-43cf-9693-1951F534E4C0[OMS])
 |===
